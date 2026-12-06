@@ -134,7 +134,7 @@ export function Atlas(): ReactElement {
         .pointColor((d) => (d as OriginPoint).food.color)
         .polygonCapColor(() => LAND);
       g.controls().autoRotate = !reduce;
-      g.pointOfView({ lat: 15, lng: 20, altitude: isNarrow() ? 2.8 : 2.3 }, reduce ? 0 : 1200);
+      g.pointOfView({ lat: 15, lng: 20, altitude: isNarrow() ? 2.05 : 2.3 }, reduce ? 0 : 1200);
       return;
     }
     const here = stops[cur];
@@ -154,7 +154,7 @@ export function Atlas(): ReactElement {
       });
     if (here) {
       g.controls().autoRotate = false;
-      g.pointOfView({ lat: here.lat - (isNarrow() ? 4 : 8), lng: here.lng, altitude: isNarrow() ? 2.1 : 1.7 }, reduce ? 0 : 1800);
+      g.pointOfView({ lat: here.lat - (isNarrow() ? 4 : 8), lng: here.lng, altitude: isNarrow() ? 1.75 : 1.7 }, reduce ? 0 : 1800);
     }
   }, [food, stops, cur, globeState]);
 
@@ -238,7 +238,7 @@ export function Atlas(): ReactElement {
         )}
       </section>
 
-      <aside className={food ? 'side has-bar' : 'side'} style={sideStyle}>
+      <aside className="side" style={sideStyle}>
         {!food ? (
           <div className="home">
             <h2>Where did your dinner come from?</h2>
@@ -301,6 +301,25 @@ export function Atlas(): ReactElement {
         )}
         <Credits />
       </aside>
+
+      {!food && (
+        <nav className="mbar mbar-home" aria-label="Explore">
+          <button type="button" onClick={() => document.querySelector('.home h3')?.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', block: 'center' })}>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5" /><rect x="14" y="4" width="6" height="6" rx="1.5" /><rect x="4" y="14" width="6" height="6" rx="1.5" /><rect x="14" y="14" width="6" height="6" rx="1.5" /></svg>
+            Foods
+          </button>
+          <button type="button" className="mplay" onClick={() => router.push(`/${FOODS[Math.floor(Math.random() * FOODS.length)].id}`)}>
+            <span className="pill">
+              <svg viewBox="0 0 24 24" aria-hidden="true" className="line"><path d="M4 7h3c5 0 5 10 10 10h3M4 17h3c2 0 3-1.5 4-3.5M13 9.5c1-2 2-2.5 4-2.5h3M18 4l3 3-3 3M18 14l3 3-3 3" /></svg>
+            </span>
+            <em>Surprise me</em>
+          </button>
+          <button type="button" onClick={() => scrollTo({ top: 0, behavior: prefersReducedMotion() ? 'auto' : 'smooth' })}>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" /><path d="M3.5 12h17M12 3.5c2.5 2.5 3.5 5.5 3.5 8.5s-1 6-3.5 8.5c-2.5-2.5-3.5-5.5-3.5-8.5s1-6 3.5-8.5z" /></svg>
+            Globe
+          </button>
+        </nav>
+      )}
 
       {food && (
         <nav className="mbar" aria-label="Journey controls" style={sideStyle}>
