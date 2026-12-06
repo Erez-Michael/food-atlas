@@ -1,12 +1,10 @@
 import { describe, expect, it } from 'vitest';
-import { arcsUpTo, clampStop, foodFromHash, visitedCountries, withOrigins } from '../src/journey.js';
+import type { Food, Stop } from '../lib/foods';
+import { arcsUpTo, clampStop, foodFromPath, textOn, visitedCountries, withOrigins } from '../lib/journey';
 
-const stops = withOrigins([
-  { place: 'A', country: 'Peru' },
-  { place: 'B', country: 'Mexico' },
-  { place: 'C', country: null, from: null },
-  { place: 'D', country: 'Spain', from: 0 },
-]);
+const stop = (place: string, country: string | null, from?: number | null): Stop =>
+  ({ y: '', place, country, lat: 0, lng: 0, title: '', text: '', dish: '', ...(from !== undefined ? { from } : {}) });
+const stops = withOrigins([stop('A', 'Peru'), stop('B', 'Mexico'), stop('C', null, null), stop('D', 'Spain', 0)]);
 
 describe('journey', () => {
   it('links each stop to the previous one unless told otherwise', () => {
@@ -29,17 +27,17 @@ describe('journey', () => {
     expect(clampStop(9, 4)).toBe(3);
   });
 
-  it('reads the food from the address hash', () => {
-    const foods = [{ id: 'tomato' }, { id: 'rice' }];
-    expect(foodFromHash('#rice', foods)).toEqual({ id: 'rice' });
-    expect(foodFromHash('', foods)).toBeNull();
-    expect(foodFromHash('#nope', foods)).toBeNull();
+  it('reads the food from the page path', () => {
+    const foods = [{ id: 'tomato' }, { id: 'rice' }] as Food[];
+    expect(foodFromPath('/rice', foods)).toEqual({ id: 'rice' });
+    expect(foodFromPath('/rice/', foods)).toEqual({ id: 'rice' });
+    expect(foodFromPath('/', foods)).toBeNull();
+    expect(foodFromPath('/nope', foods)).toBeNull();
   });
 });
 
 describe('textOn', () => {
-  it('puts dark text on pale food colours and white on deep ones', async () => {
-    const { textOn } = await import('../src/journey.js');
+  it('puts dark text on pale food colours and white on deep ones', () => {
     expect(textOn('#c9b98a')).toBe('#18201f');
     expect(textOn('#e8cf4a')).toBe('#18201f');
     expect(textOn('#6b4226')).toBe('#ffffff');

@@ -1,53 +1,55 @@
-// Network first for pages so a new deploy shows at once; cache first for everything else
-// (Vite's assets are content-hashed, so a cached copy is never stale). The build stamps
-// CACHE so each deploy starts a fresh cache and drops the old one.
-const CACHE = 'how-food-travelled-__BUILD__';
-const SHELL = ['./', './index.html', './countries-110m.json', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
+// Hand-written service worker. Pages and data are network-first with a cached fallback, so a
+// new deploy shows at once; Next's hashed static files are cache-first. The page registers
+// this file with ?v=<build id>, which names the cache, so each deploy drops the previous one.
+const VERSION = new URL(self.location.href).searchParams.get('v') || 'dev';
+const CACHE = `food-atlas-${VERSION}`;
+const SHELL = ['/', '/countries-110m.json', '/manifest.webmanifest', '/icons/icon-192.png', '/icons/icon-512.png'];
 
 self.addEventListener('install', (event) => {
-  event.waitUntil((async () => {
-    const cache = await caches.open(CACHE);
-    await cache.addAll(SHELL);
-    const html = await (await fetch('./index.html', { cache: 'no-store' })).text();
-    const assets = [...html.matchAll(/(?:src|href)="(\.\/assets\/[^"]+)"/g)].map((m) => m[1]);
-    await cache.addAll(assets);
-    await self.skipWaiting();
-  })());
+  event.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', (event) => {
   event.waitUntil((async () => {
-    for (const key of await caches.keys()) if (key !== CACHE) await caches.delete(key);
+    for (const key of await caches.keys()) if (key.startsWith('food-atlas-') && key !== CACHE) await caches.delete(key);
     await self.clients.claim();
   })());
 });
 
 self.addEventListener('message', (event) => {
   if (event.data?.type !== 'cache') return;
-  const urls = (event.data.urls || []).filter((u) => new URL(u).origin === self.location.origin);
+  const urls = (event.data.urls || []).filter((u) => new URL(u, self.location.origin).origin === self.location.origin);
   event.waitUntil(caches.open(CACHE).then((c) => Promise.all(urls.map((u) => c.add(u).catch(() => undefined)))));
 });
 
+const immutable = (url) => url.pathname.startsWith('/_next/static/') || url.pathname.startsWith('/icons/') || url.pathname === '/countries-110m.json';
+
 self.addEventListener('fetch', (event) => {
   const req = event.request;
-  if (req.method !== 'GET' || new URL(req.url).origin !== self.location.origin) return;
-  if (req.mode === 'navigate') {
+  const url = new URL(req.url);
+  if (req.method !== 'GET' || url.origin !== self.location.origin) return;
+
+  if (immutable(url)) {
     event.respondWith((async () => {
-      try {
-        const res = await fetch(req);
-        (await caches.open(CACHE)).put('./index.html', res.clone());
-        return res;
-      } catch {
-        return (await caches.match('./index.html')) || Response.error();
-      }
+      const hit = await caches.match(req);
+      if (hit) return hit;
+      const res = await fetch(req);
+      if (res.ok) (await caches.open(CACHE)).put(req, res.clone());
+      return res;
     })());
     return;
   }
+
   event.respondWith((async () => {
-    const hit = await caches.match(req);
-    if (hit) return hit;
-    const res = await fetch(req);
-    if (res.ok) (await caches.open(CACHE)).put(req, res.clone());
-    return res;
+    try {
+      const res = await fetch(req);
+      if (res.ok && req.mode === 'navigate') (await caches.open(CACHE)).put(req, res.clone());
+      return res;
+    } catch {
+      const hit = await caches.match(req, { ignoreSearch: req.mode !== 'navigate' });
+      if (hit) return hit;
+      if (req.mode === 'navigate') return (await caches.match('/')) || Response.error();
+      return Response.error();
+    }
   })());
 });

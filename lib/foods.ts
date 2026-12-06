@@ -3,7 +3,31 @@
 // travelled from. `from` defaults to the previous stop; `null` marks an independent origin.
 // Dates are approximate. Popular but unproven stories say "legend" in their text.
 
-export const CATEGORIES = [
+export type CategoryId = 'staples' | 'produce' | 'flavour' | 'drinks' | 'animals';
+
+export interface Stop {
+  y: string;
+  place: string;
+  country: string | null;
+  lat: number;
+  lng: number;
+  title: string;
+  text: string;
+  dish: string;
+  from?: number | null;
+}
+
+export interface Food {
+  id: string;
+  name: string;
+  sci: string;
+  color: string;
+  cat: CategoryId;
+  intro: string;
+  stops: Stop[];
+}
+
+export const CATEGORIES: ReadonlyArray<readonly [CategoryId, string]> = [
   ['staples', 'Staples and grains'],
   ['produce', 'Fruit and vegetables'],
   ['flavour', 'Spices and flavour'],
@@ -11,7 +35,7 @@ export const CATEGORIES = [
   ['animals', 'Animals'],
 ];
 
-export const FOODS = [
+export const FOODS: Food[] = [
   {
     id: 'tomato', name: 'Tomato', sci: 'Solanum lycopersicum', color: '#d8402b', cat: 'produce',
     intro: 'A pea-sized wild berry from the Andes, tamed in Mexico, feared in Europe as poison, and now the backbone of Italian, Indian, Middle Eastern and Chinese home cooking.',

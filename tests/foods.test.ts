@@ -1,10 +1,12 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { CATEGORIES, FOODS } from '../src/data/foods.js';
+import { CATEGORIES, FOODS } from '../lib/foods';
 
-const atlas = JSON.parse(readFileSync(new URL('../public/countries-110m.json', import.meta.url)));
+const atlas = JSON.parse(readFileSync(new URL('../public/countries-110m.json', import.meta.url), 'utf8')) as {
+  objects: { countries: { geometries: { properties: { name: string } }[] } };
+};
 const countryNames = new Set(atlas.objects.countries.geometries.map((g) => g.properties.name));
-const categoryIds = new Set(CATEGORIES.map(([id]) => id));
+const categoryIds = new Set<string>(CATEGORIES.map(([id]) => id));
 
 describe('food journeys', () => {
   it('has unique, hash-safe ids', () => {
@@ -21,7 +23,7 @@ describe('food journeys', () => {
     expect(food.stops.length).toBeGreaterThanOrEqual(5);
     food.stops.forEach((s, i) => {
       const where = `${food.id} stop ${i} (${s.place})`;
-      for (const k of ['y', 'place', 'title', 'text', 'dish']) expect(s[k], `${where}: ${k}`).toBeTruthy();
+      for (const k of ['y', 'place', 'title', 'text', 'dish'] as const) expect(s[k], `${where}: ${k}`).toBeTruthy();
       expect(Math.abs(s.lat), where).toBeLessThanOrEqual(90);
       expect(Math.abs(s.lng), where).toBeLessThanOrEqual(180);
       if (s.country !== null) expect(countryNames.has(s.country), `${where}: unknown country ${s.country}`).toBe(true);
