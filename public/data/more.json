@@ -1,0 +1,2152 @@
+{
+ "tomato": {
+  "about": [
+   "The cultivated tomato descends from Solanum pimpinellifolium, a currant-sized red berry of coastal Ecuador and Peru. Genomes from hundreds of plants point to a two-step history: semi-wild cherry tomatoes (var. cerasiforme) took shape in Ecuador and northern Peru, moved north, and were bred into large-fruited forms in Mesoamerica, where mutations in genes such as fw2.2 and lc multiplied fruit size. Soft berries rarely survive in the ground, so there is almost no archaeological record; the dates rest mainly on genetics and on Aztec-period accounts.",
+   "Spaniards met the tomato in Mexican markets, sold beside chilies and the husk tomato, whose Nahuatl name, tomatl, it shared. Europe received it through Spanish networks in Seville and Naples, but herbalists filed it with mandrake and belladonna, and for two centuries it was grown mostly by botanists and southern cooks. Its route into Asia followed Iberian ships rather than overland trade. The decisive change came in the nineteenth century with canning and bottling, which turned a perishable summer fruit into a year-round pantry ingredient.",
+   "Today the tomato is among the most valuable vegetable crops on Earth, although botanically it is a fruit; the US Supreme Court declared it a vegetable for tariff purposes in Nix v. Hedden (1893). Much of the harvest never reaches a salad: it is grown for processing into paste, sauce and ketchup, a trade dominated by China, the United States and Italy. Journalists have shown that some paste sold as Italian begins as concentrate from Xinjiang, diluted and repacked in Italy, a reminder of how industrial the fruit has become."
+  ],
+  "facts": [
+   {
+    "k": "Wild ancestor",
+    "v": "Solanum pimpinellifolium, coastal Ecuador and Peru"
+   },
+   {
+    "k": "Domesticated",
+    "v": "Mesoamerica, date uncertain, long before the Aztecs"
+   },
+   {
+    "k": "World production",
+    "v": "about 185 million tonnes a year"
+   },
+   {
+    "k": "Largest producer",
+    "v": "China"
+   }
+  ],
+  "debates": "Whether domestication began in South America with semi-wild cherry tomatoes and was finished in Mexico, or happened in Mexico alone, is still argued, and so is its date.",
+  "refs": [
+   {
+    "kind": "book",
+    "title": "Pomodoro! A History of the Tomato in Italy",
+    "by": "David Gentilcore",
+    "year": 2010,
+    "pub": "Columbia University Press",
+    "note": "How a suspect American berry became the emblem of Italian cooking."
+   },
+   {
+    "kind": "book",
+    "title": "The Tomato in America: Early History, Culture, and Cookery",
+    "by": "Andrew F. Smith",
+    "year": 1994,
+    "pub": "University of South Carolina Press",
+    "note": "Debunks the poison myths and traces ketchup and canning."
+   },
+   {
+    "kind": "paper",
+    "title": "Genomic analyses provide insights into the history of tomato breeding",
+    "by": "Lin et al.",
+    "year": 2014,
+    "journal": "Nature Genetics",
+    "doi": "10.1038/ng.3117",
+    "note": "360 genomes reveal the two-step selection that enlarged the fruit."
+   },
+   {
+    "kind": "paper",
+    "title": "Genomic Evidence for Complex Domestication History of the Cultivated Tomato in Latin America",
+    "by": "Razifard et al.",
+    "year": 2020,
+    "journal": "Molecular Biology and Evolution",
+    "doi": "10.1093/molbev/msz297",
+    "note": "Makes the case for a South American start and Mesoamerican finish."
+   }
+  ]
+ },
+ "chili": {
+  "about": [
+   "All five domesticated chili species descend from wild Capsicum of South America, but Capsicum annuum, the world's main pepper, was tamed in Mexico from the bird-spread chiltepin. Kraft and colleagues (2014) combined genetics, species-distribution models and reconstructed words for chili to place it in central-east Mexico. Starch grains on grinding stones from the Bahamas to Peru show people cooking with chilies at least 6,000 years ago. Capsaicin itself probably evolved to deter mammals and seed-rotting fungi; birds cannot taste it and scatter the seeds.",
+   "Columbus called the pods pimientos, mistaking them for relatives of black pepper, a confusion English still carries. Chilies spread faster than almost any American crop because they demanded no new tools: a dried pod holds its own seeds, grows in a kitchen garden and replaces costly imported pepper. Portuguese traders moved them around the Indian Ocean within decades, and Ottoman routes carried them into the Balkans and Hungary. By 1600 they were so naturalised in Asia that some Europeans believed they had come from India.",
+   "India is now the largest producer, consumer and exporter of dried chilies. Hot cuisines cluster in hot climates, which Billing and Sherman (1998) explained by the antimicrobial power of spices; critics point instead to cheapness, to flavouring a monotonous staple, or to the thrill the psychologist Paul Rozin called benign masochism. Chili also remade national identities: Korean gochujang, Sichuan mala and Hungarian paprika are all post-1500 inventions that now feel ancient, and gentler sweet peppers bred from the same species fill supermarket shelves."
+  ],
+  "facts": [
+   {
+    "k": "Wild ancestor",
+    "v": "chiltepin, Capsicum annuum var. glabriusculum"
+   },
+   {
+    "k": "Domesticated",
+    "v": "central-east Mexico, at least 6,000 years ago"
+   },
+   {
+    "k": "Domesticated species",
+    "v": "five: annuum, chinense, frutescens, baccatum, pubescens"
+   },
+   {
+    "k": "Heat",
+    "v": "capsaicin, sensed by the TRPV1 pain receptor"
+   }
+  ],
+  "debates": "Whether Capsicum annuum was domesticated once or in several parts of Mexico, and whether hot cuisines are best explained by food safety or by culture, are both unsettled.",
+  "refs": [
+   {
+    "kind": "book",
+    "title": "Peppers: The Domesticated Capsicums",
+    "by": "Jean Andrews",
+    "year": 1984,
+    "pub": "University of Texas Press",
+    "note": "The classic botanical and cultural survey, with the author's own paintings."
+   },
+   {
+    "kind": "book",
+    "title": "Curry: A Tale of Cooks and Conquerors",
+    "by": "Lizzie Collingham",
+    "year": 2005,
+    "pub": "Chatto & Windus",
+    "note": "How chilies and Portuguese traders reshaped Indian cooking."
+   },
+   {
+    "kind": "paper",
+    "title": "Multiple lines of evidence for the origin of domesticated chili pepper, Capsicum annuum, in Mexico",
+    "by": "Kraft et al.",
+    "year": 2014,
+    "journal": "Proceedings of the National Academy of Sciences",
+    "doi": "10.1073/pnas.1308933111",
+    "note": "Four lines of evidence that pin domestication to central-east Mexico."
+   },
+   {
+    "kind": "paper",
+    "title": "Starch Fossils and the Domestication and Dispersal of Chili Peppers (Capsicum spp. L.) in the Americas",
+    "by": "Perry et al.",
+    "year": 2007,
+    "journal": "Science",
+    "doi": "10.1126/science.1136914",
+    "note": "Starch grains that show chili cooking 6,000 years ago across the Americas."
+   },
+   {
+    "kind": "paper",
+    "title": "Antimicrobial Functions of Spices: Why Some Like it Hot",
+    "by": "Billing & Sherman",
+    "year": 1998,
+    "journal": "The Quarterly Review of Biology",
+    "doi": "10.1086/420058",
+    "note": "The antimicrobial theory of why hot climates eat hot food."
+   }
+  ]
+ },
+ "potato": {
+  "about": [
+   "All cultivated potatoes trace back to wild relatives in the Solanum brevicaule complex in the highlands of southern Peru, north of Lake Titicaca. Spooner and colleagues (2005) found a single domestication there; later genomes show farmers kept crossing their crops with wild species afterwards. Tubers rot quickly, so the date is uncertain, perhaps 8,000 years ago or more. Andean farmers selected tubers low in bitter glycoalkaloids, built thousands of landraces, and made chuño, potatoes freeze-dried by night frost and day sun that keep for years.",
+   "The potato reached Europe through Spain and the Canary Islands in the 1560s, but only a thin sample of Andean and later Chilean clones made the trip, leaving European crops genetically uniform. Rulers and reformers promoted it as famine insurance, and Nunn and Qian (2011) estimate it explains about a quarter of the growth in Old World population and urbanisation between 1700 and 1900. The same uniformity made Ireland's dependence catastrophic when the blight Phytophthora infestans arrived in 1845; about a million people died.",
+   "Potatoes are now the world's most important non-grain food crop, and China and India together grow about two-fifths of them. In the Andes, farmers still plant dozens of varieties in a single plot, spreading risk across frost, drought and disease, the opposite of the monoculture that failed in Ireland. The International Potato Center in Lima keeps thousands of these landraces in its genebank. The economist's surprise is that a humble tuber may have done as much for European urbanisation as many famous technologies."
+  ],
+  "facts": [
+   {
+    "k": "Wild ancestor",
+    "v": "Solanum brevicaule complex (S. candolleanum), southern Peru"
+   },
+   {
+    "k": "Domesticated",
+    "v": "near Lake Titicaca, perhaps 8,000 years ago or more"
+   },
+   {
+    "k": "World production",
+    "v": "about 375 million tonnes a year"
+   },
+   {
+    "k": "Irish famine",
+    "v": "about 1 million deaths, 1845 to 1852"
+   }
+  ],
+  "debates": "How old domestication is remains open, since tubers rarely survive, and so does how much Europe's potatoes owe to Andean versus coastal Chilean stock.",
+  "refs": [
+   {
+    "kind": "book",
+    "title": "The History and Social Influence of the Potato",
+    "by": "Redcliffe N. Salaman",
+    "year": 1949,
+    "pub": "Cambridge University Press",
+    "note": "The founding social history, still unmatched in scope."
+   },
+   {
+    "kind": "book",
+    "title": "Potato: A History of the Propitious Esculent",
+    "by": "John Reader",
+    "year": 2009,
+    "pub": "Yale University Press",
+    "note": "A lively global history from the Andes to modern China."
+   },
+   {
+    "kind": "paper",
+    "title": "A single domestication for potato based on multilocus amplified fragment length polymorphism genotyping",
+    "by": "Spooner et al.",
+    "year": 2005,
+    "journal": "Proceedings of the National Academy of Sciences",
+    "doi": "10.1073/pnas.0507400102",
+    "note": "Genetic evidence for one domestication in southern Peru."
+   },
+   {
+    "kind": "paper",
+    "title": "Genome diversity of tuber-bearing Solanum uncovers complex evolutionary history and targets of domestication in the cultivated potato",
+    "by": "Hardigan et al.",
+    "year": 2017,
+    "journal": "Proceedings of the National Academy of Sciences",
+    "doi": "10.1073/pnas.1714380114",
+    "note": "Genomes showing repeated crossing with wild relatives."
+   },
+   {
+    "kind": "paper",
+    "title": "The Potato's Contribution to Population and Urbanization: Evidence From A Historical Experiment",
+    "by": "Nunn & Qian",
+    "year": 2011,
+    "journal": "The Quarterly Journal of Economics",
+    "doi": "10.1093/qje/qjr009",
+    "note": "Measures the potato's effect on population and city growth."
+   }
+  ]
+ },
+ "rice": {
+  "about": [
+   "Asian rice, Oryza sativa, comes from the wild Oryza rufipogon. Huang and colleagues (2012) sequenced over a thousand rices and traced japonica to the Pearl River region of southern China, with indica formed by later crosses with local wild rice; many archaeologists favour the lower Yangtze. At Tianluoshan, Fuller and colleagues (2009) watched non-shattering spikelets rise slowly from about a quarter to two-fifths of the harvest over three centuries, around 6,700 years ago. Separately, West Africans domesticated Oryza glaberrima from wild Oryza barthii.",
+   "Rice travelled with labour-hungry paddy systems: bunded, puddled, flooded fields that demand water control and dense villages. It entered Korea and Japan with migrants of the first millennium BCE, moved west into India and Persia, and reached al-Andalus and Italy with Arab agronomy. In the Atlantic world, Judith Carney argues that enslaved West Africans brought the know-how behind South Carolina's tidal rice plantations. In the 1960s, semi-dwarf varieties like IR8 drove the Green Revolution that roughly doubled Asian yields.",
+   "Rice supplies about a fifth of the calories humans eat, and around nine-tenths of it is grown and eaten in Asia. Flooded paddies are also a large source of methane, roughly a tenth of human emissions. The surprising angle is psychological: Talhelm and colleagues (2014) found that people from China's rice-growing south think more interdependently than those from the wheat-growing north, and argued that the cooperative labour of paddy farming left a lasting mark on culture. The thesis is provocative and contested."
+  ],
+  "facts": [
+   {
+    "k": "Wild ancestors",
+    "v": "Oryza rufipogon (Asia), Oryza barthii (Africa)"
+   },
+   {
+    "k": "Domesticated",
+    "v": "southern China, c. 9,000 to 6,500 years ago; West Africa about 3,000 years ago"
+   },
+   {
+    "k": "World production",
+    "v": "about 780 million tonnes of paddy a year"
+   },
+   {
+    "k": "Grown in Asia",
+    "v": "about 90 percent"
+   }
+  ],
+  "debates": "Whether japonica arose once in the Pearl River or the Yangtze basin and whether indica had its own South Asian origin are argued, as is how much credit enslaved Africans deserve for Carolina rice.",
+  "refs": [
+   {
+    "kind": "book",
+    "title": "Black Rice: The African Origins of Rice Cultivation in the Americas",
+    "by": "Judith A. Carney",
+    "year": 2001,
+    "pub": "Harvard University Press",
+    "note": "The influential case for African expertise behind Carolina rice."
+   },
+   {
+    "kind": "book",
+    "title": "Rice: Global Networks and New Histories",
+    "by": "Francesca Bray, Peter A. Coclanis, Edda L. Fields-Black & Dagmar Schäfer (eds)",
+    "year": 2015,
+    "pub": "Cambridge University Press",
+    "note": "Rice history across Asia, Africa and the Americas."
+   },
+   {
+    "kind": "paper",
+    "title": "A map of rice genome variation reveals the origin of cultivated rice",
+    "by": "Huang et al.",
+    "year": 2012,
+    "journal": "Nature",
+    "doi": "10.1038/nature11532",
+    "note": "A genome map of 1,083 rices pointing to southern China."
+   },
+   {
+    "kind": "paper",
+    "title": "The Domestication Process and Domestication Rate in Rice: Spikelet Bases from the Lower Yangtze",
+    "by": "Fuller et al.",
+    "year": 2009,
+    "journal": "Science",
+    "doi": "10.1126/science.1166605",
+    "note": "Watches domestication happen slowly at Tianluoshan."
+   },
+   {
+    "kind": "paper",
+    "title": "The Rise and Fall of African Rice Cultivation Revealed by Analysis of 246 New Genomes",
+    "by": "Cubry et al.",
+    "year": 2018,
+    "journal": "Current Biology",
+    "doi": "10.1016/j.cub.2018.05.066",
+    "note": "246 genomes tell the rise and fall of African rice."
+   },
+   {
+    "kind": "paper",
+    "title": "Large-Scale Psychological Differences Within China Explained by Rice Versus Wheat Agriculture",
+    "by": "Talhelm et al.",
+    "year": 2014,
+    "journal": "Science",
+    "doi": "10.1126/science.1246850",
+    "note": "The rice-wheat theory of cultural differences in China."
+   }
+  ]
+ },
+ "maize": {
+  "about": [
+   "Maize looks nothing like its ancestor. Balsas teosinte, a Mexican grass, bears a few kernels locked in stony cases; Matsuoka and colleagues (2002) showed all maize descends from it in a single domestication about 9,000 years ago. Starch grains and phytoliths at Xihuatoxtla rockshelter in the Balsas valley confirm maize use by 8,700 years ago. A handful of genes, notably tb1 and tga1, changed branching and freed kernels from their cases. Kistler and colleagues (2018) showed maize left Mexico only partly domesticated and was finished in South America.",
+   "Maize reached the Mississippi valley early but became a staple there only around 900 CE, feeding chiefdoms such as Cahokia. In the Atlantic world it became the cheap fuel of slavery: grown on the Gold Coast to provision slave ships and adopted across Africa as a hungry-season crop. In Qing China it opened hill country to settlers, and Chen and Kung (2016) attribute about a fifth of China's population growth from 1776 to 1910 to it. Where Europeans ate it without alkaline nixtamalisation, pellagra followed.",
+   "Maize is now the largest grain crop by weight, over a billion tonnes a year, yet most is never eaten by people directly: it feeds livestock, ethanol distilleries and sweetener factories, and the United States and China grow over half of it. In Mexico the milpa of maize, beans and squash survives alongside industrial imports. The anthropological twist is dependency: the cob holds its kernels so tightly that maize cannot reseed itself. It is a plant that would vanish within a few years without people."
+  ],
+  "facts": [
+   {
+    "k": "Wild ancestor",
+    "v": "Balsas teosinte, Zea mays ssp. parviglumis"
+   },
+   {
+    "k": "Domesticated",
+    "v": "Balsas River valley, Mexico, about 9,000 years ago"
+   },
+   {
+    "k": "World production",
+    "v": "about 1.2 billion tonnes a year"
+   },
+   {
+    "k": "Grows wild",
+    "v": "never: the cob cannot scatter its seed"
+   }
+  ],
+  "debates": "Scholars still argue whether early maize was grown for grain or for its sugary stalks, and where in the Americas full domestication was completed.",
+  "refs": [
+   {
+    "kind": "book",
+    "title": "Corn and Capitalism: How a Botanical Bastard Grew to Global Dominance",
+    "by": "Arturo Warman",
+    "year": 2003,
+    "pub": "University of North Carolina Press",
+    "note": "Maize's global spread told by a Mexican anthropologist."
+   },
+   {
+    "kind": "book",
+    "title": "Maize and Grace: Africa's Encounter with a New World Crop, 1500-2000",
+    "by": "James C. McCann",
+    "year": 2005,
+    "pub": "Harvard University Press",
+    "note": "How maize became Africa's most important food."
+   },
+   {
+    "kind": "paper",
+    "title": "A single domestication for maize shown by multilocus microsatellite genotyping",
+    "by": "Matsuoka et al.",
+    "year": 2002,
+    "journal": "Proceedings of the National Academy of Sciences",
+    "doi": "10.1073/pnas.052125199",
+    "note": "Shows all maize comes from one domestication from Balsas teosinte."
+   },
+   {
+    "kind": "paper",
+    "title": "Starch grain and phytolith evidence for early ninth millennium B.P. maize from the Central Balsas River Valley, Mexico",
+    "by": "Piperno et al.",
+    "year": 2009,
+    "journal": "Proceedings of the National Academy of Sciences",
+    "doi": "10.1073/pnas.0812525106",
+    "note": "The earliest direct evidence of maize, 8,700 years ago."
+   },
+   {
+    "kind": "paper",
+    "title": "Multiproxy evidence highlights a complex evolutionary legacy of maize in South America",
+    "by": "Kistler et al.",
+    "year": 2018,
+    "journal": "Science",
+    "doi": "10.1126/science.aav0207",
+    "note": "Ancient genomes show domestication was finished in South America."
+   },
+   {
+    "kind": "paper",
+    "title": "Of maize and men: the effect of a New World crop on population and economic growth in China",
+    "by": "Chen & Kung",
+    "year": 2016,
+    "journal": "Journal of Economic Growth",
+    "doi": "10.1007/s10887-016-9125-8",
+    "note": "Maize's effect on population growth in Qing China."
+   }
+  ]
+ },
+ "wheat": {
+  "about": [
+   "Wheat is several domestications in one. Einkorn was tamed from wild Triticum boeoticum, and DNA fingerprinting (Heun and colleagues, 1997) points to the Karacadağ hills of southeast Turkey; emmer came from wild emmer in the same Fertile Crescent, about 10,500 years ago. Bread wheat arose later by accident, when domesticated emmer crossed with the wild goatgrass Aegilops tauschii near the Caspian, giving a plant with three genomes. Melinda Zeder stresses how slow it was: non-shattering ears took a thousand years or more to dominate harvests.",
+   "Wheat travelled with farming itself: into Europe with Anatolian farmers, south to the Nile, east to the Indus, and into northern China by about 2500 BCE, where it slowly displaced millet. Imperial Rome lived on grain shipped from Egypt and North Africa, and its free grain dole fed some 200,000 citizens. Later frontiers, the black earth of Ukraine, the Great Plains with Mennonite hard winter wheat, Argentina and Australia, made wheat the first truly global commodity, priced by telegraph in Chicago and Liverpool.",
+   "Wheat supplies about a fifth of human calories and protein and is the most traded grain in the world; countries such as Egypt depend on imports, and bread prices have toppled governments. Its gluten, uniquely elastic among cereal proteins, is what makes risen bread possible. Economists have found subtler legacies too: Alesina and colleagues (2013) linked plough farming of crops like wheat to more unequal gender norms that persist today, because ploughing favoured upper-body strength and kept women out of the fields."
+  ],
+  "facts": [
+   {
+    "k": "Wild ancestors",
+    "v": "wild einkorn and wild emmer; goatgrass for bread wheat"
+   },
+   {
+    "k": "Domesticated",
+    "v": "Fertile Crescent, about 10,500 years ago"
+   },
+   {
+    "k": "Genome",
+    "v": "about 16 billion base pairs, five times the human genome"
+   },
+   {
+    "k": "World production",
+    "v": "about 800 million tonnes a year"
+   }
+  ],
+  "debates": "Whether wheat was domesticated in one core area of southeast Turkey or slowly and diffusely across the whole Fertile Crescent is a long-running argument.",
+  "refs": [
+   {
+    "kind": "book",
+    "title": "Domestication of Plants in the Old World",
+    "by": "Daniel Zohary, Maria Hopf & Ehud Weiss",
+    "year": 2012,
+    "pub": "Oxford University Press",
+    "note": "The standard reference on how Old World crops were domesticated."
+   },
+   {
+    "kind": "paper",
+    "title": "Site of Einkorn Wheat Domestication Identified by DNA Fingerprinting",
+    "by": "Heun et al.",
+    "year": 1997,
+    "journal": "Science",
+    "doi": "10.1126/science.278.5341.1312",
+    "note": "DNA fingerprinting that points einkorn's origin to Karacadağ."
+   },
+   {
+    "kind": "paper",
+    "title": "The Origins of Agriculture in the Near East",
+    "by": "Zeder",
+    "year": 2011,
+    "journal": "Current Anthropology",
+    "doi": "10.1086/659307",
+    "note": "A synthesis of how slowly Near Eastern farming emerged."
+   },
+   {
+    "kind": "paper",
+    "title": "Shifting the limits in wheat research and breeding using a fully annotated reference genome",
+    "by": "International Wheat Genome Sequencing Consortium (IWGSC)",
+    "year": 2018,
+    "journal": "Science",
+    "doi": "10.1126/science.aar7191",
+    "note": "The bread wheat reference genome."
+   },
+   {
+    "kind": "paper",
+    "title": "On the Origins of Gender Roles: Women and the Plough",
+    "by": "Alesina et al.",
+    "year": 2013,
+    "journal": "The Quarterly Journal of Economics",
+    "doi": "10.1093/qje/qjt005",
+    "note": "Links plough agriculture to modern gender roles."
+   }
+  ]
+ },
+ "coffee": {
+  "about": [
+   "Arabica coffee is itself a hybrid. Long before people, Coffea canephora (robusta) crossed with Coffea eugenioides in the forests of southwestern Ethiopia and South Sudan; Salojärvi and colleagues (2024) date the event to roughly 600,000 years ago and show the species passed through tight bottlenecks since. Wild arabica still grows in Ethiopia's montane forests. There is no archaeology of early use: the goatherd Kaldi appears only in a seventeenth-century European telling, and the first reliable evidence of drinking comes from Sufi circles in Yemen in the fifteenth century.",
+   "Yemen, through the port of Mocha, held a near-monopoly for two centuries, and coffee spread along pilgrimage and trade routes to Mecca, Cairo and Istanbul, where coffeehouses alarmed authorities as places of gossip and sedition. Europeans broke the monopoly by moving plants: the Dutch to Java, and a tree from Amsterdam's garden to Paris that seeded the French Caribbean. Enslaved workers in Saint-Domingue grew roughly half the world's coffee by 1789; after the Haitian Revolution, Brazil took over, still on slave labour until 1888.",
+   "World output is about 10 million tonnes of green beans a year; Brazil grows about a third and Vietnam, mostly robusta, comes second, while most coffee is grown by smallholders in the tropics and drunk in the North. The genetic base of Latin American arabica is strikingly narrow, descended from a few trees. Davis and colleagues (2019) found that about 60 percent of the 124 wild coffee species are threatened with extinction, a serious risk for a crop that may need wild genes to survive a hotter climate."
+  ],
+  "facts": [
+   {
+    "k": "Origin of species",
+    "v": "natural hybrid of C. canephora and C. eugenioides"
+   },
+   {
+    "k": "Native range",
+    "v": "highland forests of Ethiopia and South Sudan"
+   },
+   {
+    "k": "First drunk",
+    "v": "Sufi circles in Yemen, 1400s"
+   },
+   {
+    "k": "World production",
+    "v": "about 10 million tonnes of green beans a year"
+   },
+   {
+    "k": "Wild species threatened",
+    "v": "about 60 percent of 124"
+   }
+  ],
+  "debates": "Whether coffee was first used as food or drink in Ethiopia before Yemeni Sufis made it a beverage is uncertain, since the early record is legend rather than evidence.",
+  "refs": [
+   {
+    "kind": "book",
+    "title": "Coffee and Coffeehouses: The Origins of a Social Beverage in the Medieval Near East",
+    "by": "Ralph S. Hattox",
+    "year": 1985,
+    "pub": "University of Washington Press",
+    "note": "The scholarly history of coffee's Arab and Ottoman beginnings."
+   },
+   {
+    "kind": "book",
+    "title": "Uncommon Grounds: The History of Coffee and How It Transformed Our World",
+    "by": "Mark Pendergrast",
+    "year": 1999,
+    "pub": "Basic Books",
+    "note": "A broad history from Ethiopia to the coffee trade."
+   },
+   {
+    "kind": "book",
+    "title": "The Coffee-House: A Cultural History",
+    "by": "Markman Ellis",
+    "year": 2004,
+    "pub": "Weidenfeld & Nicolson",
+    "note": "How the coffeehouse shaped London's public life."
+   },
+   {
+    "kind": "paper",
+    "title": "The genome and population genomics of allopolyploid Coffea arabica reveal the diversification history of modern coffee cultivars",
+    "by": "Salojärvi et al.",
+    "year": 2024,
+    "journal": "Nature Genetics",
+    "doi": "10.1038/s41588-024-01695-w",
+    "note": "The arabica genome and the narrow ancestry of modern cultivars."
+   },
+   {
+    "kind": "paper",
+    "title": "High extinction risk for wild coffee species and implications for coffee sector sustainability",
+    "by": "Davis et al.",
+    "year": 2019,
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aav3473",
+    "note": "Extinction risk across all wild coffee species."
+   }
+  ]
+ },
+ "tea": {
+  "about": [
+   "Tea comes from Camellia sinensis, an evergreen of the mountains where China, Myanmar and northeast India meet. Genomes show that the small-leaved Chinese variety and the large-leaved Assam variety split long ago and were probably domesticated separately, one in China and the other in Yunnan or India. The oldest physical tea yet found was buried in the tomb of the Han emperor Jing, who died in 141 BCE; Lu and colleagues (2016) identified it from caffeine and theanine, and found tea at Ngari in western Tibet by about 200 CE.",
+   "Tea spread first as a Chinese export good. Lu Yu's Classic of Tea, around 760 CE, codified the drink; monks carried powdered tea to Japan; and the Tea Horse Road traded compressed bricks for Tibetan horses. Europeans arrived late, and Britain's tea-for-silver deficit with China helped drive the opium trade and two wars. In 1848 to 1851 the botanist Robert Fortune smuggled plants and expertise out of China, while Assam's native tea founded India's plantation industry on indentured labour.",
+   "Tea is the most-drunk beverage on Earth after water. China grows about half of it, India comes second, and Kenya is the largest exporter of black tea. Green, oolong and black tea all come from the same leaf; the difference is how far it is allowed to oxidise. The anthropological surprise is how national a borrowed drink can become: Erika Rappaport shows that British tea drinking was built by advertising and empire, while Morocco's mint tea was made with green tea supplied by British merchants."
+  ],
+  "facts": [
+   {
+    "k": "Native range",
+    "v": "mountains of southwest China, Myanmar and Assam"
+   },
+   {
+    "k": "Varieties",
+    "v": "var. sinensis (small leaf) and var. assamica (large leaf)"
+   },
+   {
+    "k": "Oldest tea found",
+    "v": "tomb of Han emperor Jing, before 141 BCE"
+   },
+   {
+    "k": "Largest producer",
+    "v": "China, about half of world output"
+   }
+  ],
+  "debates": "Whether Assam tea was domesticated independently in India, and how long people drank tea before the Han-era evidence, are open questions.",
+  "refs": [
+   {
+    "kind": "book",
+    "title": "The True History of Tea",
+    "by": "Victor H. Mair & Erling Hoh",
+    "year": 2009,
+    "pub": "Thames & Hudson",
+    "note": "Tea's spread across Asia and beyond, by a leading sinologist."
+   },
+   {
+    "kind": "book",
+    "title": "A Thirst for Empire: How Tea Shaped the Modern World",
+    "by": "Erika Rappaport",
+    "year": 2017,
+    "pub": "Princeton University Press",
+    "note": "How empire and marketing made tea British."
+   },
+   {
+    "kind": "paper",
+    "title": "Earliest tea as evidence for one branch of the Silk Road across the Tibetan Plateau",
+    "by": "Lu et al.",
+    "year": 2016,
+    "journal": "Scientific Reports",
+    "doi": "10.1038/srep18955",
+    "note": "Identifies the oldest tea in a Han tomb and in western Tibet."
+   },
+   {
+    "kind": "paper",
+    "title": "The Reference Genome of Tea Plant and Resequencing of 81 Diverse Accessions Provide Insights into Its Genome Evolution and Adaptation",
+    "by": "Xia et al.",
+    "year": 2020,
+    "journal": "Molecular Plant",
+    "doi": "10.1016/j.molp.2020.04.010",
+    "note": "Tea's genome and 81 resequenced plants trace its evolution."
+   },
+   {
+    "kind": "paper",
+    "title": "Draft genome sequence of Camellia sinensis var. sinensis provides insights into the evolution of the tea genome and tea quality",
+    "by": "Wei et al.",
+    "year": 2018,
+    "journal": "Proceedings of the National Academy of Sciences",
+    "doi": "10.1073/pnas.1719622115",
+    "note": "The Chinese tea genome and the chemistry of flavour."
+   }
+  ]
+ },
+ "sugar": {
+  "about": [
+   "Noble sugar cane, Saccharum officinarum, was selected in New Guinea from the wild cane Saccharum robustum, perhaps 8,000 years ago, for thick, juicy stalks that were chewed raw rather than processed. Genetic studies reviewed by Grivet and colleagues (2004) show that the canes of India and China arose later from hybrids with the hardier wild Saccharum spontaneum. Modern commercial canes are complex hybrids bred in Java and India around 1900, crossing noble and wild canes; their genomes carry more than a hundred chromosomes.",
+   "Crystal sugar was an Indian invention of the first centuries CE, and the words sugar and candy descend from Sanskrit sharkara and khanda. Persian and Arab growers carried cane and boiling techniques across the Islamic world to Egypt, Sicily and Spain. Then came the Atlantic plantation complex of Madeira, Brazil and the Caribbean, which consumed the lives of millions of enslaved Africans. Sidney Mintz argued that sugar turned from a rare spice into a cheap staple of the British working class, fuelling industrial labour.",
+   "Sugar cane is the heaviest crop on Earth, about 1.9 billion tonnes a year, and Brazil grows about two-fifths of it, turning much into fuel ethanol; beet supplies about a fifth of the world's sugar. Its colonial legacies are still being measured. Dell and Olken (2019) found that Javanese villages near Dutch colonial sugar factories are today more industrialised and better educated than similar villages nearby, a surprising case where an extractive system left a lasting local footprint of roads, mills and skills."
+  ],
+  "facts": [
+   {
+    "k": "Wild ancestor",
+    "v": "Saccharum robustum, New Guinea"
+   },
+   {
+    "k": "Domesticated",
+    "v": "New Guinea, perhaps 8,000 years ago"
+   },
+   {
+    "k": "Words",
+    "v": "sugar and candy from Sanskrit sharkara and khanda"
+   },
+   {
+    "k": "World production",
+    "v": "about 1.9 billion tonnes of cane a year"
+   },
+   {
+    "k": "Share of sugar from cane",
+    "v": "about four-fifths"
+   }
+  ],
+  "debates": "Whether noble cane was domesticated only in New Guinea, and exactly when and where Indians first crystallised sugar, are still debated.",
+  "refs": [
+   {
+    "kind": "book",
+    "title": "Sweetness and Power: The Place of Sugar in Modern History",
+    "by": "Sidney W. Mintz",
+    "year": 1985,
+    "pub": "Viking",
+    "note": "The classic anthropology of sugar, slavery and the British diet."
+   },
+   {
+    "kind": "book",
+    "title": "The Sugar Cane Industry: An Historical Geography from Its Origins to 1914",
+    "by": "J. H. Galloway",
+    "year": 1989,
+    "pub": "Cambridge University Press",
+    "note": "How cane and its technology moved from Asia to the Americas."
+   },
+   {
+    "kind": "paper",
+    "title": "A Review of Recent Molecular Genetics Evidence for Sugarcane Evolution and Domestication",
+    "by": "Grivet et al.",
+    "year": 2004,
+    "journal": "Ethnobotany Research and Applications",
+    "doi": "10.17348/era.2.0.9-17",
+    "note": "Reviews the genetic evidence for where and how cane was domesticated."
+   },
+   {
+    "kind": "paper",
+    "title": "Allele-defined genome of the autopolyploid sugarcane Saccharum spontaneum L.",
+    "by": "Zhang et al.",
+    "year": 2018,
+    "journal": "Nature Genetics",
+    "doi": "10.1038/s41588-018-0237-2",
+    "note": "The genome of wild cane, a parent of modern hybrids."
+   },
+   {
+    "kind": "paper",
+    "title": "The Development Effects of the Extractive Colonial Economy: The Dutch Cultivation System in Java",
+    "by": "Dell & Olken",
+    "year": 2019,
+    "journal": "The Review of Economic Studies",
+    "doi": "10.1093/restud/rdz017",
+    "note": "Long-run effects of Dutch colonial sugar factories in Java."
+   }
+  ]
+ },
+ "cacao": {
+  "about": [
+   "Theobroma cacao is native to the upper Amazon, where its genetic diversity is highest; Motamayor and colleagues (2008) divided it into ten genetic groups. Zarrillo and colleagues (2018) found cacao starch, theobromine and ancient DNA in pottery at Santa Ana-La Florida in southeast Ecuador, about 5,300 years old, the oldest evidence of its use. Mesoamerica became chocolate's cultural heartland: residues in vessels at Puerto Escondido, Honduras, show cacao drinks by about 1100 BCE, perhaps first a fermented beer made from the sweet pulp.",
+   "Maya and Aztec elites drank cacao frothed with maize, chili and flowers, and the beans served as tribute and small change. Marcy Norton argues that Spaniards did not invent European chocolate but learned the taste from Mesoamerican cooks and kept their recipes. The drink spread through Spanish courts, convents and merchant networks, while production moved to Venezuela, Ecuador and then West Africa. Industrial inventions remade it: the Van Houten cocoa press of 1828, and milk chocolate in Vevey in 1875.",
+   "West Africa now grows about 70 percent of the world's cacao, mostly on small family farms in Côte d'Ivoire and Ghana, and surveys have found more than a million children working in the harvest there. The ecology is fragile and surprising: cacao flowers are pollinated almost only by tiny biting midges, and just a small fraction set fruit. Shaded cacao gardens, such as the cabruca system of Bahia, can shelter forest biodiversity, while sun-grown expansion has cleared much of Côte d'Ivoire's rainforest."
+  ],
+  "facts": [
+   {
+    "k": "Native range",
+    "v": "upper Amazon basin"
+   },
+   {
+    "k": "Oldest use",
+    "v": "about 5,300 years ago, Santa Ana-La Florida, Ecuador"
+   },
+   {
+    "k": "World production",
+    "v": "about 5 million tonnes of beans a year"
+   },
+   {
+    "k": "Leading producer",
+    "v": "Côte d'Ivoire, about two-fifths"
+   },
+   {
+    "k": "Pollinators",
+    "v": "tiny midges"
+   }
+  ],
+  "debates": "Scholars debate whether cacao was domesticated in the Amazon and carried north or tamed again in Mesoamerica, and whether the first cacao drink was pulp beer rather than chocolate.",
+  "refs": [
+   {
+    "kind": "book",
+    "title": "The True History of Chocolate",
+    "by": "Sophie D. Coe & Michael D. Coe",
+    "year": 1996,
+    "pub": "Thames & Hudson",
+    "note": "The standard history from the Olmec to modern chocolate."
+   },
+   {
+    "kind": "book",
+    "title": "Sacred Gifts, Profane Pleasures: A History of Tobacco and Chocolate in the Atlantic World",
+    "by": "Marcy Norton",
+    "year": 2008,
+    "pub": "Cornell University Press",
+    "note": "How Europeans acquired a Mesoamerican taste."
+   },
+   {
+    "kind": "paper",
+    "title": "The use and domestication of Theobroma cacao during the mid-Holocene in the upper Amazon",
+    "by": "Zarrillo et al.",
+    "year": 2018,
+    "journal": "Nature Ecology & Evolution",
+    "doi": "10.1038/s41559-018-0697-x",
+    "note": "The oldest cacao use, in Ecuador's upper Amazon."
+   },
+   {
+    "kind": "paper",
+    "title": "Chemical and archaeological evidence for the earliest cacao beverages",
+    "by": "Henderson et al.",
+    "year": 2007,
+    "journal": "Proceedings of the National Academy of Sciences",
+    "doi": "10.1073/pnas.0708815104",
+    "note": "Chemical traces of the earliest cacao drinks in Honduras."
+   },
+   {
+    "kind": "paper",
+    "title": "Geographic and Genetic Population Differentiation of the Amazonian Chocolate Tree (Theobroma cacao L)",
+    "by": "Motamayor et al.",
+    "year": 2008,
+    "journal": "PLoS ONE",
+    "doi": "10.1371/journal.pone.0003311",
+    "note": "Defines ten genetic groups of cacao."
+   }
+  ]
+ },
+ "banana": {
+  "about": [
+   "Most edible bananas are seedless, sterile clones derived from two wild, seed-filled species: Musa acuminata and Musa balbisiana of Southeast Asia and New Guinea. At Kuk Swamp in the New Guinea highlands, Denham and colleagues (2003) found banana phytoliths in cultivation features about 7,000 years old. Perrier and colleagues (2011) combined genetics, archaeology and linguistics: seedless diploids were selected in New Guinea and island Southeast Asia, then crossed across the region into triploids such as plantains and the Cavendish, which must be replanted by hand.",
+   "Bananas crossed oceans surprisingly early. Scott and colleagues (2020) found banana traces in the dental calculus of people buried at Megiddo in the Levant in the second millennium BCE. East Africa's Great Lakes developed unique highland cooking bananas, and Central Africa's plantain diversity implies long cultivation. Portuguese and Spanish sailors carried them to the Atlantic islands and Hispaniola by 1516. In the late 1800s American fruit companies built railways, ports and political influence across Central America, the origin of the phrase banana republic.",
+   "Bananas and plantains together are a staple for hundreds of millions, and only about a sixth of the harvest is traded; India and China grow the most. Export bananas are almost all one clone, the Cavendish, which replaced the Gros Michel after Panama disease, a soil fungus, destroyed plantations in the 1950s. A new strain, Tropical Race 4, now threatens Cavendish. In Uganda, where people eat some of the most bananas per person in the world, the cooking banana matooke is close to a synonym for food."
+  ],
+  "facts": [
+   {
+    "k": "Wild ancestors",
+    "v": "Musa acuminata and Musa balbisiana"
+   },
+   {
+    "k": "Earliest cultivation",
+    "v": "Kuk Swamp, New Guinea, about 7,000 years ago"
+   },
+   {
+    "k": "World production",
+    "v": "about 135 million tonnes of bananas a year, plus plantains"
+   },
+   {
+    "k": "Traded",
+    "v": "about a sixth of the crop"
+   }
+  ],
+  "debates": "When bananas reached Africa, and whether by direct Austronesian voyages or through Indian Ocean coastal trade, is disputed; early phytolith dates from Cameroon remain contested.",
+  "refs": [
+   {
+    "kind": "book",
+    "title": "Banana Cultures: Agriculture, Consumption, and Environmental Change in Honduras and the United States",
+    "by": "John Soluri",
+    "year": 2005,
+    "pub": "University of Texas Press",
+    "note": "Environmental history of the export banana and its diseases."
+   },
+   {
+    "kind": "book",
+    "title": "Banana: The Fate of the Fruit That Changed the World",
+    "by": "Dan Koeppel",
+    "year": 2008,
+    "pub": "Hudson Street Press",
+    "note": "A readable account of the Cavendish and its threats."
+   },
+   {
+    "kind": "paper",
+    "title": "Origins of Agriculture at Kuk Swamp in the Highlands of New Guinea",
+    "by": "Denham et al.",
+    "year": 2003,
+    "journal": "Science",
+    "doi": "10.1126/science.1085255",
+    "note": "Early agriculture, bananas included, at Kuk Swamp."
+   },
+   {
+    "kind": "paper",
+    "title": "Multidisciplinary perspectives on banana (Musa spp.) domestication",
+    "by": "Perrier et al.",
+    "year": 2011,
+    "journal": "Proceedings of the National Academy of Sciences",
+    "doi": "10.1073/pnas.1102001108",
+    "note": "Genetics, archaeology and linguistics of domestication."
+   },
+   {
+    "kind": "paper",
+    "title": "Exotic foods reveal contact between South Asia and the Near East during the second millennium BCE",
+    "by": "Scott et al.",
+    "year": 2020,
+    "journal": "Proceedings of the National Academy of Sciences",
+    "doi": "10.1073/pnas.2014956117",
+    "note": "Banana and turmeric in Bronze Age Levantine teeth."
+   }
+  ]
+ },
+ "spices": {
+  "about": [
+   "Black pepper is a vine native to the Western Ghats of southwest India, where wild forms still climb forest trees; its genome (Hu and colleagues, 2019) reveals the enzymes that build piperine, the compound behind its bite. Nutmeg and mace come from one tree, Myristica fragrans, native only to the tiny Banda Islands, and cloves from a handful of islands in north Maluku. For all three, the date of domestication is unknown; use is traced through trade, as when turmeric and other South Asian foods turn up in Bronze Age Levantine teeth.",
+   "Spices were the archetypal luxury of long-distance trade: light, durable, and multiplied in value at every port. Roman ships rode the monsoon to India for pepper, and excavations at the Red Sea port of Berenike found peppercorns stored in a temple. Venice and Mamluk Egypt then controlled the European end, until Portugal reached India by sea and the Dutch East India Company seized the Banda Islands by massacre in 1621. Paul Freedman shows spices appealed as medicine, status and a taste of paradise, not to mask spoiled meat.",
+   "The monopolies broke when the Frenchman Pierre Poivre smuggled nutmeg and clove seedlings to Mauritius in the 1770s, and Zanzibar soon became a clove island. Today Vietnam is the largest pepper producer, and spices are cheap. The surprising destination of cloves is Indonesia itself: most of the world's crop is burned in kretek cigarettes, which crackle as the clove oil ignites. A spice that once drew fleets around the world now mostly goes up in smoke on the islands where it began."
+  ],
+  "facts": [
+   {
+    "k": "Black pepper",
+    "v": "Piper nigrum, native to the Western Ghats, India"
+   },
+   {
+    "k": "Nutmeg and mace",
+    "v": "one tree, Myristica fragrans, native to the Banda Islands"
+   },
+   {
+    "k": "Cloves",
+    "v": "Syzygium aromaticum, native to north Maluku"
+   },
+   {
+    "k": "Largest pepper producer",
+    "v": "Vietnam"
+   },
+   {
+    "k": "Main use of cloves today",
+    "v": "Indonesian kretek cigarettes"
+   }
+  ],
+  "debates": "How early the Indian Ocean spice trade began is unresolved: peppercorns in Ramesses II's mummy and Bronze Age cloves in Syria imply contacts long before written records, but the routes are unknown.",
+  "refs": [
+   {
+    "kind": "book",
+    "title": "Spice: The History of a Temptation",
+    "by": "Jack Turner",
+    "year": 2004,
+    "pub": "Alfred A. Knopf",
+    "note": "Why spices mattered to Europeans, from Rome to the Renaissance."
+   },
+   {
+    "kind": "book",
+    "title": "Out of the East: Spices and the Medieval Imagination",
+    "by": "Paul Freedman",
+    "year": 2008,
+    "pub": "Yale University Press",
+    "note": "Dispels the spoiled-meat myth and explains medieval demand."
+   },
+   {
+    "kind": "book",
+    "title": "Berenike and the Ancient Maritime Spice Route",
+    "by": "Steven E. Sidebotham",
+    "year": 2011,
+    "pub": "University of California Press",
+    "note": "The excavated port that linked Rome to India."
+   },
+   {
+    "kind": "paper",
+    "title": "The chromosome-scale reference genome of black pepper provides insight into piperine biosynthesis",
+    "by": "Hu et al.",
+    "year": 2019,
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-019-12607-6",
+    "note": "The black pepper genome and how piperine is made."
+   },
+   {
+    "kind": "paper",
+    "title": "Exotic foods reveal contact between South Asia and the Near East during the second millennium BCE",
+    "by": "Scott et al.",
+    "year": 2020,
+    "journal": "Proceedings of the National Academy of Sciences",
+    "doi": "10.1073/pnas.2014956117",
+    "note": "South Asian foods in the teeth of Bronze Age Levantines."
+   }
+  ]
+ },
+ "citrus": {
+  "about": [
+   "Wu and colleagues (2018) sequenced 58 citrus genomes and found the genus radiated in the southeast foothills of the Himalayas about eight million years ago. Nearly every familiar fruit is a hybrid of a few ancestral species, chiefly citron, mandarin and pummelo. The sweet orange is a mandarin-pummelo cross backcrossed to mandarin; the lemon is citron crossed with sour orange; the grapefruit arose in eighteenth-century Barbados from pummelo and sweet orange. Domestication happened in southern China and northeast India, where mandarins and pummelos have been grown for millennia.",
+   "Citron came west first. Langgut (2017) traced it in pollen from a Persian-period royal garden at Ramat Rahel near Jerusalem, around the fifth century BCE, and it became a ritual fruit of the Jewish harvest festival. Lemons and sour oranges spread around the Mediterranean with Arab agronomy, while sweet oranges arrived late, on Portuguese ships in the 1500s, which is why Greek, Turkish and Arabic still call them by names derived from Portugal. Citrus juice later prevented scurvy on naval ships.",
+   "Oranges are now the most-grown citrus, and Brazil's São Paulo groves and Florida's built a global juice industry around frozen concentrate. That industry is under siege: citrus greening, a bacterial disease spread by a tiny psyllid, has cut Florida's orange harvest by more than nine-tenths since the early 2000s. The surprising angle is linguistic: orange the colour is named after the fruit, through Sanskrit naranga, Persian narang and Arabic naranj, and English had no word for that colour before the fruit arrived."
+  ],
+  "facts": [
+   {
+    "k": "Origin",
+    "v": "southeast foothills of the Himalayas"
+   },
+   {
+    "k": "Ancestral species",
+    "v": "mainly citron, mandarin and pummelo"
+   },
+   {
+    "k": "First in the Mediterranean",
+    "v": "citron, around 500 BCE"
+   },
+   {
+    "k": "World production",
+    "v": "oranges alone about 75 million tonnes a year"
+   },
+   {
+    "k": "Florida since citrus greening",
+    "v": "harvest down by more than nine-tenths"
+   }
+  ],
+  "debates": "Exactly where and when mandarins and sweet oranges were first cultivated is unclear, and so is when lemons reached the Mediterranean, since Roman images are ambiguous and secure finds are late.",
+  "refs": [
+   {
+    "kind": "book",
+    "title": "Citrus: A History",
+    "by": "Pierre Laszlo",
+    "year": 2007,
+    "pub": "University of Chicago Press",
+    "note": "A chemist's history of the fruit, its trade and its science."
+   },
+   {
+    "kind": "book",
+    "title": "The Land Where Lemons Grow: The Story of Italy and Its Citrus Fruit",
+    "by": "Helena Attlee",
+    "year": 2014,
+    "pub": "Particular Books",
+    "note": "Citrus in Italian landscape, cooking and commerce."
+   },
+   {
+    "kind": "paper",
+    "title": "Genomics of the origin and evolution of Citrus",
+    "by": "Wu et al.",
+    "year": 2018,
+    "journal": "Nature",
+    "doi": "10.1038/nature25447",
+    "note": "58 genomes reveal the origin and hybrid ancestry of citrus."
+   },
+   {
+    "kind": "paper",
+    "title": "The Citrus Route Revealed: From Southeast Asia into the Mediterranean",
+    "by": "Langgut",
+    "year": 2017,
+    "journal": "HortScience",
+    "doi": "10.21273/hortsci11023-16",
+    "note": "Archaeobotanical route of citrus into the Mediterranean."
+   }
+  ]
+ },
+ "soy": {
+  "about": [
+   "Soybean was domesticated from the wild vine Glycine soja, which has tiny, hard, dark seeds and pods that burst. Archaeobotanist Gyoung-Ah Lee and colleagues (2011) found seeds growing steadily larger in northern China, Korea and Japan between about 5,000 and 3,000 years ago, suggesting more than one centre of selection. Resequencing of hundreds of wild and cultivated lines (Zhou and colleagues, 2015) identified genes for seed size, oil content and pod shattering. Domestication also removed seed dormancy, so the beans sprout when planted.",
+   "Soy's genius lay in processing. Dry beans are hard to digest, but fermenting and curdling turned them into jiang paste, the ancestor of soy sauce and miso, into tofu, natto and Java's tempeh. Tofu is traditionally credited to a Han prince, though firm evidence is centuries later. The West barely knew it: Samuel Bowen planted soybeans in Georgia in 1765 to make soy sauce, but American farmers adopted them only in the 1920s to 1940s, for oil and animal feed.",
+   "Production is about 370 million tonnes a year, and Brazil and the United States grow nearly three-quarters of it, after Brazilian breeders created tropical varieties that opened the Cerrado savanna from the 1970s. About three-quarters of soy feeds livestock as meal, and China buys about 60 percent of the beans traded worldwide. Ecology is the surprise: a fermented-food bean from East Asia became a driver of South American deforestation, checked in part by the 2006 Amazon Soy Moratorium."
+  ],
+  "facts": [
+   {
+    "k": "Wild ancestor",
+    "v": "Glycine soja"
+   },
+   {
+    "k": "Domesticated",
+    "v": "northern China, Korea and Japan, c. 5,000 to 3,000 years ago"
+   },
+   {
+    "k": "World production",
+    "v": "about 370 million tonnes a year"
+   },
+   {
+    "k": "Used as animal feed",
+    "v": "about three-quarters"
+   },
+   {
+    "k": "Largest importer",
+    "v": "China, about 60 percent of world trade"
+   }
+  ],
+  "debates": "Whether soybean was domesticated once in China or independently in Korea and Japan too, and when tofu was really invented, are argued.",
+  "refs": [
+   {
+    "kind": "book",
+    "title": "The World of Soy",
+    "by": "Christine M. Du Bois, Chee-Beng Tan & Sidney Mintz (eds)",
+    "year": 2008,
+    "pub": "University of Illinois Press",
+    "note": "Anthropologists on soy across Asia and the Americas."
+   },
+   {
+    "kind": "book",
+    "title": "The Story of Soy",
+    "by": "Christine M. Du Bois",
+    "year": 2018,
+    "pub": "Reaktion Books",
+    "note": "A concise global history of the bean."
+   },
+   {
+    "kind": "paper",
+    "title": "Archaeological Soybean (Glycine max) in East Asia: Does Size Matter?",
+    "by": "Lee et al.",
+    "year": 2011,
+    "journal": "PLoS ONE",
+    "doi": "10.1371/journal.pone.0026720",
+    "note": "Seed size from archaeological sites across East Asia."
+   },
+   {
+    "kind": "paper",
+    "title": "Soybean domestication: the origin, genetic architecture and molecular bases",
+    "by": "Sedivy et al.",
+    "year": 2017,
+    "journal": "New Phytologist",
+    "doi": "10.1111/nph.14418",
+    "note": "A review of where and how soybean was domesticated."
+   },
+   {
+    "kind": "paper",
+    "title": "Resequencing 302 wild and cultivated accessions identifies genes related to domestication and improvement in soybean",
+    "by": "Zhou et al.",
+    "year": 2015,
+    "journal": "Nature Biotechnology",
+    "doi": "10.1038/nbt.3096",
+    "note": "302 genomes and the genes of domestication."
+   }
+  ]
+ },
+ "cassava": {
+  "about": [
+   "Olsen and Schaal (1999) traced cassava to the wild Manihot esculenta subspecies flabellifolia on the southern rim of the Amazon basin, in today's Rondônia and Mato Grosso. Archaeology now backs them: Lombardo and colleagues (2020) found manioc phytoliths about 10,350 years old in forest islands of Bolivia's Llanos de Moxos, and Watling and colleagues (2018) found it among early crops at Teotonio on the upper Madeira. Farmers selected sweet cassava, safe after cooking, and bitter cassava, rich in cyanide-releasing compounds that must be grated, pressed and fermented away.",
+   "Taíno cooks taught the Spanish to bake cassava bread, and Portuguese slavers carried the root from Brazil to the Kingdom of Kongo and West Africa in the 1500s as provisions for ships and forts. William O. Jones showed that adoption was slow and uneven; much of Africa took cassava up only in the nineteenth and twentieth centuries, sometimes under colonial orders to plant it as famine insurance. It reached India and Southeast Asia through Portuguese and Dutch hands, and later became Thailand's great export crop.",
+   "Cassava is now a staple for hundreds of millions, about 330 million tonnes a year, and Nigeria is the largest grower. It tolerates drought and poor soil and can be left in the ground for months as a living granary. The darker side is chemistry: when bitter cassava is processed too quickly, in drought or war, cyanide exposure can cause konzo, a sudden permanent paralysis seen in parts of Central and East Africa. The Amazonian women's processing knowledge did not always travel with the plant."
+  ],
+  "facts": [
+   {
+    "k": "Wild ancestor",
+    "v": "Manihot esculenta ssp. flabellifolia"
+   },
+   {
+    "k": "Domesticated",
+    "v": "southwestern Amazonia, about 10,000 years ago"
+   },
+   {
+    "k": "World production",
+    "v": "about 330 million tonnes a year"
+   },
+   {
+    "k": "Largest producer",
+    "v": "Nigeria"
+   },
+   {
+    "k": "Toxin",
+    "v": "cyanogenic glucosides, chiefly linamarin"
+   }
+  ],
+  "debates": "Whether sweet and bitter cassava came from separate domestications, and how much Africa's adoption was driven by slaving, by colonial decree or by farmers' own choices, are debated.",
+  "refs": [
+   {
+    "kind": "book",
+    "title": "Manioc in Africa",
+    "by": "William O. Jones",
+    "year": 1959,
+    "pub": "Stanford University Press",
+    "note": "The classic study of cassava's adoption across Africa."
+   },
+   {
+    "kind": "book",
+    "title": "The Columbian Exchange: Biological and Cultural Consequences of 1492",
+    "by": "Alfred W. Crosby",
+    "year": 1972,
+    "pub": "Greenwood Press",
+    "note": "The book that named the exchange of crops between hemispheres."
+   },
+   {
+    "kind": "paper",
+    "title": "Evidence on the origin of cassava: Phylogeography of Manihot esculenta",
+    "by": "Olsen & Schaal",
+    "year": 1999,
+    "journal": "Proceedings of the National Academy of Sciences",
+    "doi": "10.1073/pnas.96.10.5586",
+    "note": "Genetic evidence for cassava's Amazonian origin."
+   },
+   {
+    "kind": "paper",
+    "title": "Direct archaeological evidence for Southwestern Amazonia as an early plant domestication and food production centre",
+    "by": "Watling et al.",
+    "year": 2018,
+    "journal": "Plos one",
+    "doi": "10.1371/journal.pone.0199868",
+    "note": "Early crops, cassava among them, in southwestern Amazonia."
+   },
+   {
+    "kind": "paper",
+    "title": "Early Holocene crop cultivation and landscape modification in Amazonia",
+    "by": "Lombardo et al.",
+    "year": 2020,
+    "journal": "Nature",
+    "doi": "10.1038/s41586-020-2162-7",
+    "note": "Manioc cultivation 10,350 years ago in Bolivia."
+   }
+  ]
+ },
+ "peanut": {
+  "about": [
+   "The peanut is a hybrid of two wild species, Arachis duranensis and Arachis ipaensis. Their ranges barely overlap today, and Bertioli and colleagues (2019) suggest that people probably brought them together in southern Bolivia and northwest Argentina, after which a rare cross doubled its chromosomes and produced a fertile new plant. Peanuts bury their pods underground, so wild species spread only slowly on their own. Dillehay and colleagues (2007) found peanut remains nearly 8,000 years old in Peru's Nanchoc valley, far from the wild parents.",
+   "Moche potters in Peru made peanut-shaped vessels, and the Portuguese carried peanuts to West Africa in the 1500s, where they resembled the native Bambara groundnut and were adopted quickly. They reached China through Fujian and became a major oil crop under the Ming and Qing. In the nineteenth century French Senegal became a peanut colony, exporting oil for Marseille soap. Peanuts came to North America with enslaved Africans; the word goober comes from the Kikongo nguba.",
+   "World production is about 54 million tonnes a year in the shell; China grows about a third, India comes second, and much of it is crushed for oil. Two health stories frame the crop today. Aflatoxin, a poison made by moulds on poorly stored nuts, is a serious cause of liver cancer and a barrier to African exports. And the LEAP trial of 2015 overturned medical advice by showing that feeding peanuts to infants cuts the risk of peanut allergy by around four-fifths."
+  ],
+  "facts": [
+   {
+    "k": "Wild ancestors",
+    "v": "Arachis duranensis and Arachis ipaensis"
+   },
+   {
+    "k": "Domesticated",
+    "v": "southern Bolivia and northwest Argentina"
+   },
+   {
+    "k": "Oldest remains",
+    "v": "nearly 8,000 years old, northern Peru"
+   },
+   {
+    "k": "World production",
+    "v": "about 54 million tonnes a year, in shell"
+   },
+   {
+    "k": "Word",
+    "v": "goober, from Kikongo nguba"
+   }
+  ],
+  "debates": "When the hybrid formed, and whether people deliberately moved one wild parent into the other's range, remain open.",
+  "refs": [
+   {
+    "kind": "book",
+    "title": "Peanuts: The Illustrious History of the Goober Pea",
+    "by": "Andrew F. Smith",
+    "year": 2002,
+    "pub": "University of Illinois Press",
+    "note": "From the Andes to American peanut butter."
+   },
+   {
+    "kind": "book",
+    "title": "The Columbian Exchange: Biological and Cultural Consequences of 1492",
+    "by": "Alfred W. Crosby",
+    "year": 1972,
+    "pub": "Greenwood Press",
+    "note": "Puts the peanut among the crops that crossed the Atlantic after 1492."
+   },
+   {
+    "kind": "paper",
+    "title": "The genome sequence of segmental allotetraploid peanut Arachis hypogaea",
+    "by": "Bertioli et al.",
+    "year": 2019,
+    "journal": "Nature Genetics",
+    "doi": "10.1038/s41588-019-0405-z",
+    "note": "The peanut genome and its hybrid origin."
+   },
+   {
+    "kind": "paper",
+    "title": "Preceramic Adoption of Peanut, Squash, and Cotton in Northern Peru",
+    "by": "Dillehay et al.",
+    "year": 2007,
+    "journal": "Science",
+    "doi": "10.1126/science.1141395",
+    "note": "Peanut, squash and cotton in early Peruvian farming."
+   }
+  ]
+ },
+ "vanilla": {
+  "about": [
+   "Vanilla planifolia is a climbing orchid of tropical Mexico and Central America, and its pods develop their flavour only after months of curing, sweating and drying. Lubinsky and colleagues (2008) found that cultivated vanilla is genetically narrow, derived from wild vines of northern Veracruz and the Totonac country around Papantla, and that it may not have been cultivated long before the Spanish arrived. A twist came in 2019, when Linares and colleagues found vanillin in Bronze Age jugs at Megiddo, likely from an Old World vanilla species.",
+   "The Aztecs received vanilla as tribute from the Totonac to flavour cacao, and the Spanish took both to Europe. Elsewhere the vines flowered but bore no pods, because the pollinators stayed in Mexico. In 1841 Edmond Albius, an enslaved twelve-year-old on Réunion, devised the method of hand-pollinating each flower with a sliver of bamboo, still used today. Réunion's Bourbon vanilla spread to Madagascar and the Comoros, while chemists synthesised vanillin in 1874, eventually from wood pulp and petrochemicals.",
+   "Madagascar now grows about four-fifths of the world's natural vanilla, in the SAVA region of the northeast. Prices swing wildly with cyclones and speculation, and in boom years farmers brand individual green pods with pin patterns and guard their vines at night against theft. Natural vanilla is a small fraction of all vanilla flavour sold, often estimated at under one percent, and it is one of the most labour-intensive crops in the world: every pod begins with a human hand pollinating a flower."
+  ],
+  "facts": [
+   {
+    "k": "Plant",
+    "v": "climbing orchid, Vanilla planifolia"
+   },
+   {
+    "k": "Native range",
+    "v": "tropical Mexico and Central America"
+   },
+   {
+    "k": "Hand pollination",
+    "v": "Edmond Albius, Réunion, 1841"
+   },
+   {
+    "k": "Leading producer",
+    "v": "Madagascar, about four-fifths of natural vanilla"
+   }
+  ],
+  "debates": "Whether the Totonac cultivated vanilla before the conquest or only gathered wild pods is unresolved, as is which plant supplied the vanillin at Bronze Age Megiddo.",
+  "refs": [
+   {
+    "kind": "book",
+    "title": "Vanilla: Travels in Search of the Ice Cream Orchid",
+    "by": "Tim Ecott",
+    "year": 2004,
+    "pub": "Grove Press",
+    "note": "From Mexico to Madagascar, with the story of Edmond Albius."
+   },
+   {
+    "kind": "book",
+    "title": "Vanilla: The Cultural History of the World's Favorite Flavor and Fragrance",
+    "by": "Patricia Rain",
+    "year": 2004,
+    "pub": "Jeremy P. Tarcher/Penguin",
+    "note": "A cultural history of vanilla and its trade."
+   },
+   {
+    "kind": "paper",
+    "title": "Origins and Dispersal of Cultivated Vanilla (Vanilla planifolia Jacks. [Orchidaceae])",
+    "by": "Lubinsky et al.",
+    "year": 2008,
+    "journal": "Economic Botany",
+    "doi": "10.1007/s12231-008-9014-y",
+    "note": "Genetic origins and dispersal of cultivated vanilla."
+   },
+   {
+    "kind": "paper",
+    "title": "First evidence for vanillin in the old world: Its use as mortuary offering in Middle Bronze Canaan",
+    "by": "Linares et al.",
+    "year": 2019,
+    "journal": "Journal of Archaeological Science: Reports",
+    "doi": "10.1016/j.jasrep.2019.03.034",
+    "note": "Vanillin residues in Bronze Age jugs at Megiddo."
+   }
+  ]
+ },
+ "noodles": {
+  "about": [
+   "Noodles are a technique rather than a species, so their origin is a question of dough. The oldest claimed noodles, a coil of thin strands in an upturned bowl at Lajia on the upper Yellow River, about 4,000 years old, were identified by Lu and colleagues (2005) as made mostly from foxtail and broomcorn millet. Experiments by Ge and colleagues (2010) showed that pure millet dough is very hard to pull into noodles, so the find is still debated. Wheat noodles are secure in Han-dynasty texts, after rotary querns spread from the west.",
+   "Two families grew apart. Chinese noodle-making moved east into Korea and Japan and south into rice-noodle traditions, while Persian reshteh and Arab itriyya, a dried pasta, spread west; the geographer al-Idrisi described itriyya made for export at Trabia in Sicily in 1154. Hard durum wheat, high in protein, suited drying and storage. Naples industrialised macaroni with kneading machines and screw presses in the 1600s, and Italian emigration carried pasta worldwide. In Japan, ramen grew from Chinese cooks' noodle soups.",
+   "Instant noodles alone are eaten at a rate of about 120 billion servings a year, invented in 1958 by Momofuku Ando in Osaka. George Solt shows that ramen's postwar boom owed much to American wheat surpluses and occupation food policy, which pushed Japanese diets from rice toward flour. The best-known story is a myth: Marco Polo did not bring pasta to Italy, and the legend is often traced to a 1929 article in an American pasta trade magazine, the Macaroni Journal."
+  ],
+  "facts": [
+   {
+    "k": "Oldest claimed noodles",
+    "v": "Lajia, China, about 4,000 years ago (debated)"
+   },
+   {
+    "k": "First record of dried pasta trade",
+    "v": "al-Idrisi, Sicily, 1154"
+   },
+   {
+    "k": "Pasta wheat",
+    "v": "durum, Triticum turgidum ssp. durum"
+   },
+   {
+    "k": "Instant noodles",
+    "v": "invented 1958; about 120 billion servings a year"
+   }
+  ],
+  "debates": "Whether the Lajia noodles were really made of millet is disputed, and so is whether Italian pasta descends from Arab itriyya or from older Roman doughs such as lagana.",
+  "refs": [
+   {
+    "kind": "book",
+    "title": "Pasta: The Story of a Universal Food",
+    "by": "Silvano Serventi & Françoise Sabban",
+    "year": 2002,
+    "pub": "Columbia University Press",
+    "note": "The parallel histories of Italian pasta and Chinese noodles."
+   },
+   {
+    "kind": "book",
+    "title": "The Untold History of Ramen: How Political Crisis in Japan Spawned a Global Food Craze",
+    "by": "George Solt",
+    "year": 2014,
+    "pub": "University of California Press",
+    "note": "Ramen as a story of war, occupation and wheat."
+   },
+   {
+    "kind": "paper",
+    "title": "Millet noodles in Late Neolithic China",
+    "by": "Lu et al.",
+    "year": 2005,
+    "journal": "Nature",
+    "doi": "10.1038/437967a",
+    "note": "The 4,000-year-old millet noodles of Lajia."
+   },
+   {
+    "kind": "paper",
+    "title": "Can noodles be made from millet? An experimental investigation of noodle manufacture together with starch grain analyses",
+    "by": "Ge et al.",
+    "year": 2010,
+    "journal": "Archaeometry",
+    "doi": "10.1111/j.1475-4754.2010.00539.x",
+    "note": "Experiments questioning whether millet noodles are possible."
+   }
+  ]
+ },
+ "onion": {
+  "about": [
+   "Neither onion nor garlic is known in a truly wild state. The onion, Allium cepa, is closest to wild species of the Central Asian mountains such as Allium vavilovii; garlic's supposed ancestor, Allium longicuspis, is now often regarded as a primitive form of garlic itself. Garlic is almost entirely sterile and has been grown from cloves for millennia, so most varieties are ancient clones. Both have enormous genomes, about 16 billion base pairs each, five times larger than ours, sequenced only recently (Finkers 2021; Sun 2020).",
+   "Because they travelled with the earliest farmers, their spread is mostly invisible. Babylonian recipe tablets, the oldest known, call for onion, leek and garlic in stew after stew; Egyptians placed garlic in Tutankhamun's tomb and depicted onions among offerings. Romans planted garlic across their empire, and medieval Europe ate onions as a poor man's staple. Chinese texts credit the envoy Zhang Qian with bringing large-headed garlic from the west in the second century BCE, though smaller native garlics were known earlier. Columbus carried onions to the Caribbean.",
+   "The world grows about 110 million tonnes of onions and 30 million of garlic a year, and China produces about three-quarters of the garlic. Onion is the base of mirepoix, soffritto, sofrito and tadka, which makes it perhaps the most universal flavour in cooking. The chemistry is the surprise: the tear-making gas, syn-propanethial-S-oxide, is produced by a dedicated enzyme found only in 2002, and garlic's allicin forms only when the clove is crushed. Japanese breeders have since produced a tearless onion."
+  ],
+  "facts": [
+   {
+    "k": "Wild ancestors",
+    "v": "unknown; nearest relatives in Central Asian mountains"
+   },
+   {
+    "k": "Garlic propagation",
+    "v": "by cloves; varieties are clones"
+   },
+   {
+    "k": "World production",
+    "v": "about 110 million tonnes of onions, 30 million of garlic"
+   },
+   {
+    "k": "Largest garlic producer",
+    "v": "China, about three-quarters"
+   },
+   {
+    "k": "Tear gas",
+    "v": "syn-propanethial-S-oxide"
+   }
+  ],
+  "debates": "Where onion and garlic were domesticated is unknown because no truly wild populations survive, and the date garlic reached China is debated.",
+  "refs": [
+   {
+    "kind": "book",
+    "title": "Domestication of Plants in the Old World",
+    "by": "Daniel Zohary, Maria Hopf & Ehud Weiss",
+    "year": 2012,
+    "pub": "Oxford University Press",
+    "note": "The best summary of what is known about Allium origins."
+   },
+   {
+    "kind": "book",
+    "title": "The Oldest Cuisine in the World: Cooking in Mesopotamia",
+    "by": "Jean Bottéro",
+    "year": 2004,
+    "pub": "University of Chicago Press",
+    "note": "The Babylonian recipe tablets, translated and explained."
+   },
+   {
+    "kind": "paper",
+    "title": "Insights from the first genome assembly of Onion (Allium cepa)",
+    "by": "Finkers et al.",
+    "year": 2021,
+    "journal": "G3 Genes|Genomes|Genetics",
+    "doi": "10.1093/g3journal/jkab243",
+    "note": "The first onion genome, and why it is so large."
+   },
+   {
+    "kind": "paper",
+    "title": "A Chromosome-Level Genome Assembly of Garlic (Allium sativum) Provides Insights into Genome Evolution and Allicin Biosynthesis",
+    "by": "Sun et al.",
+    "year": 2020,
+    "journal": "Molecular Plant",
+    "doi": "10.1016/j.molp.2020.07.019",
+    "note": "The garlic genome and the chemistry of allicin."
+   }
+  ]
+ },
+ "apple": {
+  "about": [
+   "The domestic apple descends mainly from Malus sieversii, the wild apple of the Tian Shan mountains of Kazakhstan, where forests of strikingly variable trees still grow. Cornille and colleagues (2012) found that as apples travelled west along Silk Road routes they hybridised heavily with the European crab apple Malus sylvestris, which contributes as much to modern genomes. Duan and colleagues (2017) proposed fruit enlargement in two stages. Spengler (2019) argues that large wild apples evolved for dispersal by big mammals such as bears and horses.",
+   "Apples do not breed true: every seed is a genetic lottery, so domestic varieties depend on grafting, which Greek and Roman writers describe in detail. Romans spread named varieties through their provinces, monasteries kept them through the Middle Ages, and Normandy and England built cider cultures. American settlers planted seedlings, mostly for cider, which produced a burst of chance varieties. Two of today's favourites began this way or through breeding: Granny Smith in Sydney in 1868, and Fuji, bred at Fujisaki in Aomori and released in 1962.",
+   "World production is about 95 million tonnes a year, and China grows about half of it. Shops sell a handful of varieties from among thousands, kept crisp for months by controlled-atmosphere storage. The wild ancestor is in trouble: Malus sieversii is listed as vulnerable, as Kazakhstan's fruit forests shrink under grazing and development. The surprise is ecological: the sweet apple may owe its existence to large animals, and today its genetic reserve depends on conservation of a few mountain valleys."
+  ],
+  "facts": [
+   {
+    "k": "Wild ancestor",
+    "v": "Malus sieversii, Tian Shan mountains"
+   },
+   {
+    "k": "Second ancestor",
+    "v": "European crab apple, Malus sylvestris"
+   },
+   {
+    "k": "Propagation",
+    "v": "grafting, since seeds do not breed true"
+   },
+   {
+    "k": "World production",
+    "v": "about 95 million tonnes a year"
+   },
+   {
+    "k": "Largest producer",
+    "v": "China, about half"
+   }
+  ],
+  "debates": "How much of the apple's domestication happened in Central Asia and how much during later hybridisation in Europe, and when grafting began, remain uncertain.",
+  "refs": [
+   {
+    "kind": "book",
+    "title": "The Story of the Apple",
+    "by": "Barrie E. Juniper & David J. Mabberley",
+    "year": 2006,
+    "pub": "Timber Press",
+    "note": "The botanist's account of the Tian Shan and the apple's journey."
+   },
+   {
+    "kind": "paper",
+    "title": "New Insight into the History of Domesticated Apple: Secondary Contribution of the European Wild Apple to the Genome of Cultivated Varieties",
+    "by": "Cornille et al.",
+    "year": 2012,
+    "journal": "PLoS Genetics",
+    "doi": "10.1371/journal.pgen.1002703",
+    "note": "The European crab apple's large share in the apple genome."
+   },
+   {
+    "kind": "paper",
+    "title": "Genome re-sequencing reveals the history of apple and supports a two-stage model for fruit enlargement",
+    "by": "Duan et al.",
+    "year": 2017,
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-017-00336-7",
+    "note": "Resequenced apples and a two-stage model of domestication."
+   },
+   {
+    "kind": "paper",
+    "title": "Origins of the Apple: The Role of Megafaunal Mutualism in the Domestication of Malus and Rosaceous Trees",
+    "by": "Spengler",
+    "year": 2019,
+    "journal": "Frontiers in Plant Science",
+    "doi": "10.3389/fpls.2019.00617",
+    "note": "Megafauna, seed dispersal and the origin of big apples."
+   }
+  ]
+ },
+ "chicken": {
+  "about": [
+   "Chickens descend mainly from the red junglefowl subspecies Gallus gallus spadiceus of southwest China, Thailand and Myanmar, according to 863 genomes studied by Wang and colleagues (2020). Peters and colleagues (2022) re-examined the bones: many claimed Neolithic chickens from northern China turned out to be pheasants or misdated. The earliest secure domestic chickens come from Ban Non Wat in central Thailand, about 1650 to 1250 BCE, when dry-rice and millet fields drew junglefowl close to villages and people.",
+   "Best and colleagues (2022) dated chickens' arrival in the Mediterranean and Europe to about 800 BCE, and showed that for centuries they were exotic birds, kept for cockfighting, divination and burial offerings rather than eaten; regular eating spread under Roman rule. Austronesian voyagers carried chickens across the Pacific, and a chicken bone from El Arenal in Chile has been claimed as evidence of Polynesian contact before Columbus, though later DNA work disputes it. Industrial broiler breeding took off in the United States after 1945.",
+   "More than 20 billion chickens are alive at any moment, more than any other bird, and about 75 billion are slaughtered each year. Modern broilers reach slaughter weight in about six weeks, growing several times faster than birds of the 1950s. The surprising angle is geological: researchers have proposed the broiler's bones, abundant, uniform and unlike any wild bird's, as a fossil marker of the Anthropocene. A bird first kept perhaps for fighting and ritual is now humanity's main source of meat."
+  ],
+  "facts": [
+   {
+    "k": "Wild ancestor",
+    "v": "red junglefowl, Gallus gallus spadiceus"
+   },
+   {
+    "k": "Domesticated",
+    "v": "mainland Southeast Asia, c. 1650 to 1250 BCE"
+   },
+   {
+    "k": "Reached Europe",
+    "v": "about 800 BCE, at first not eaten"
+   },
+   {
+    "k": "Alive at any time",
+    "v": "more than 20 billion"
+   },
+   {
+    "k": "Slaughtered",
+    "v": "about 75 billion a year"
+   }
+  ],
+  "debates": "The date of domestication has moved from 8,000 to 10,000 years ago to about 3,500 years ago, and whether Polynesians brought chickens to South America before Columbus is still argued.",
+  "refs": [
+   {
+    "kind": "book",
+    "title": "Why Did the Chicken Cross the World? The Epic Saga of the Bird That Powers Civilization",
+    "by": "Andrew Lawler",
+    "year": 2014,
+    "pub": "Atria Books",
+    "note": "A journalist's global history of the chicken."
+   },
+   {
+    "kind": "paper",
+    "title": "863 genomes reveal the origin and domestication of chicken",
+    "by": "Wang et al.",
+    "year": 2020,
+    "journal": "Cell Research",
+    "doi": "10.1038/s41422-020-0349-y",
+    "note": "863 genomes identify the chicken's wild ancestor."
+   },
+   {
+    "kind": "paper",
+    "title": "The biocultural origins and dispersal of domestic chickens",
+    "by": "Peters et al.",
+    "year": 2022,
+    "journal": "Proceedings of the National Academy of Sciences",
+    "doi": "10.1073/pnas.2121978119",
+    "note": "Re-dates domestication to about 3,500 years ago in Thailand."
+   },
+   {
+    "kind": "paper",
+    "title": "Redefining the timing and circumstances of the chicken's introduction to Europe and north-west Africa",
+    "by": "Best et al.",
+    "year": 2022,
+    "journal": "Antiquity",
+    "doi": "10.15184/aqy.2021.90",
+    "note": "When chickens reached Europe, and why they were not eaten."
+   },
+   {
+    "kind": "paper",
+    "title": "Radiocarbon and DNA evidence for a pre-Columbian introduction of Polynesian chickens to Chile",
+    "by": "Storey et al.",
+    "year": 2007,
+    "journal": "Proceedings of the National Academy of Sciences",
+    "doi": "10.1073/pnas.0703993104",
+    "note": "The contested case for pre-Columbian chickens in Chile."
+   }
+  ]
+ },
+ "pineapple": {
+  "about": [
+   "The pineapple, Ananas comosus, comes from lowland South America, where its wild relative, variety ananassoides, grows widely. Domestication is usually placed in the Paraná-Paraguay basin, though the greatest diversity of cultivated forms lies further north, around the Guiana Shield and upper Rio Negro. Ming and colleagues (2015) sequenced its genome and showed how it runs CAM photosynthesis, opening its pores at night to save water. Each fruit is a fusion of many individual berries, and cultivated plants are seedless, propagated from crowns and side shoots.",
+   "Columbus met the pineapple on Guadeloupe in 1493, and Europeans became obsessed with it. It was so hard to grow in hothouses that in eighteenth-century Britain a pineapple could be rented as a table centrepiece, and it became an emblem of hospitality. The Portuguese spread it quickly to India, Africa and the Philippines. In 1901 James Dole began canning in Hawaii, where plantations recruited Asian labourers. In 1962 a Greek-Canadian cook in Chatham, Ontario put it on pizza.",
+   "World production is about 29 million tonnes a year, with the Philippines, Costa Rica and Indonesia among the leaders; Costa Rica dominates the fresh export trade with the sweet MD-2 hybrid introduced in the 1990s. Pineapple contains bromelain, an enzyme that digests protein, which is why it makes the mouth tingle and stops gelatin from setting. In the Philippines, fibres from its leaves are woven into piña cloth, used for the formal barong tagalog shirt."
+  ],
+  "facts": [
+   {
+    "k": "Native range",
+    "v": "lowland South America"
+   },
+   {
+    "k": "Wild relative",
+    "v": "Ananas comosus var. ananassoides"
+   },
+   {
+    "k": "Photosynthesis",
+    "v": "CAM, pores open at night"
+   },
+   {
+    "k": "World production",
+    "v": "about 29 million tonnes a year"
+   },
+   {
+    "k": "Leading fresh exporter",
+    "v": "Costa Rica"
+   }
+  ],
+  "debates": "Where the pineapple was domesticated is uncertain: the Paraná-Paraguay basin has long been favoured, but northern Amazonia and the Guiana Shield hold the most cultivated diversity.",
+  "refs": [
+   {
+    "kind": "book",
+    "title": "The Pineapple: King of Fruits",
+    "by": "Fran Beauman",
+    "year": 2005,
+    "pub": "Chatto & Windus",
+    "note": "The European pineapple craze and its hothouses."
+   },
+   {
+    "kind": "book",
+    "title": "Pineapple Culture: A History of the Tropical and Temperate Zones",
+    "by": "Gary Y. Okihiro",
+    "year": 2009,
+    "pub": "University of California Press",
+    "note": "Pineapple, empire and labour in Hawaii and beyond."
+   },
+   {
+    "kind": "paper",
+    "title": "The pineapple genome and the evolution of CAM photosynthesis",
+    "by": "Ming et al.",
+    "year": 2015,
+    "journal": "Nature Genetics",
+    "doi": "10.1038/ng.3435",
+    "note": "The pineapple genome and CAM photosynthesis."
+   }
+  ]
+ },
+ "avocado": {
+  "about": [
+   "The avocado, Persea americana, is native to Mesoamerica. Coxcatlán cave in the Tehuacán Valley holds avocado seeds about 10,000 years old, and later layers show seeds growing larger, which suggests selection. Three horticultural races emerged: Mexican, from the highlands and cold-tolerant; Guatemalan; and West Indian, from the lowlands. Rendón-Anaya and colleagues (2019) sequenced the genome and confirmed that Hass is a Mexican-Guatemalan hybrid. The huge seed is often called an evolutionary anachronism, a fruit built for dispersal by extinct giant ground sloths.",
+   "Spaniards borrowed the Nahuatl name ahuacatl as aguacate and planted the trees in Spain, but the fruit stayed regional for centuries. California's industry began in the late 1800s, and in 1935 the postman Rudolph Hass patented a seedling from his garden in La Habra Heights, the first patented tree. Israel bred and exported avocados from the 1920s and 1930s. Brazil eats avocado sweet, blended with milk and sugar. Mexican avocados re-entered the United States only in 1997, after a pest-control ban dating to 1914.",
+   "World production is about 9 million tonnes a year, and Mexico grows about a third of it, mostly in Michoacán. Demand has had costs: forests cleared for orchards, water conflicts in Chile's Petorca valley, and extortion of growers by Mexican cartels, which treat avocados as green gold. The anthropological angle is status: a fruit once eaten mainly in Mesoamerica became, through marketing and the Super Bowl, a global marker of healthy, aspirational eating."
+  ],
+  "facts": [
+   {
+    "k": "Native range",
+    "v": "Mesoamerica"
+   },
+   {
+    "k": "Earliest remains",
+    "v": "Coxcatlán cave, Puebla, about 10,000 years ago"
+   },
+   {
+    "k": "Races",
+    "v": "Mexican, Guatemalan and West Indian"
+   },
+   {
+    "k": "World production",
+    "v": "about 9 million tonnes a year"
+   },
+   {
+    "k": "Leading producer",
+    "v": "Mexico, about a third"
+   }
+  ],
+  "debates": "When the avocado moved from managed wild trees to true domestication is unclear, and the megafauna dispersal idea, though popular, is hard to test.",
+  "refs": [
+   {
+    "kind": "book",
+    "title": "Avocado: A Global History",
+    "by": "Jeff Miller",
+    "year": 2020,
+    "pub": "Reaktion Books",
+    "note": "A short history from Mesoamerica to avocado toast."
+   },
+   {
+    "kind": "paper",
+    "title": "Some aspects of avocado (Persea americana Mill.) diversity and domestication in Mesoamerica",
+    "by": "Galindo-Tovar et al.",
+    "year": 2007,
+    "journal": "Genetic Resources and Crop Evolution",
+    "doi": "10.1007/s10722-007-9250-5",
+    "note": "Avocado diversity and domestication in Mesoamerica."
+   },
+   {
+    "kind": "paper",
+    "title": "The avocado genome informs deep angiosperm phylogeny, highlights introgressive hybridization, and reveals pathogen-influenced gene space adaptation",
+    "by": "Rendón-Anaya et al.",
+    "year": 2019,
+    "journal": "Proceedings of the National Academy of Sciences",
+    "doi": "10.1073/pnas.1822129116",
+    "note": "The avocado genome and the hybrid ancestry of Hass."
+   }
+  ]
+ },
+ "eggplant": {
+  "about": [
+   "Unlike its cousins the tomato and potato, the eggplant, Solanum melongena, is an Old World nightshade. Its wild progenitor, Solanum insanum, ranges from Madagascar to Southeast Asia. Meyer and colleagues (2012) found genetic evidence for more than one domestication, in India and in China or Southeast Asia. Wang, Gao and Knapp (2008) read Chinese texts from 59 BCE onward and traced farmers' selection for larger, less bitter fruit and changes in shape. Early eggplants were small, bitter and often spiny.",
+   "Its name records its journey: Sanskrit vatingana became Persian badingan, Arabic badhinjan, Spanish berenjena, Catalan albergínia and French aubergine. Arab agronomists cultivated it from Baghdad to al-Andalus, and Abbasid court cooks made it a delicacy. Ottoman cooks stuffed and braised it, Sicily and southern Italy made caponata and parmigiana, and northern Europe distrusted it as the mad apple, mela insana. English eggplant comes from white, egg-shaped varieties grown as curiosities in the 1700s.",
+   "World production is about 60 million tonnes a year, and China and India grow about nine-tenths of it. Eggplant also became a test case for genetic engineering in South Asia: India placed a moratorium on insect-resistant Bt brinjal in 2010 after public protests, while Bangladesh approved it in 2013, making it the region's first genetically modified food crop. The crop's politics in South Asia now turn on smallholders, pesticides and trust as much as on taste."
+  ],
+  "facts": [
+   {
+    "k": "Wild ancestor",
+    "v": "Solanum insanum"
+   },
+   {
+    "k": "Domesticated",
+    "v": "India and China or Southeast Asia, more than once"
+   },
+   {
+    "k": "Earliest Chinese record",
+    "v": "59 BCE"
+   },
+   {
+    "k": "World production",
+    "v": "about 60 million tonnes a year"
+   },
+   {
+    "k": "China and India",
+    "v": "about nine-tenths of the crop"
+   }
+  ],
+  "debates": "How many times and where eggplant was domesticated, in India, China, Southeast Asia or all three, is unresolved.",
+  "refs": [
+   {
+    "kind": "book",
+    "title": "A Mediterranean Feast",
+    "by": "Clifford A. Wright",
+    "year": 1999,
+    "pub": "William Morrow",
+    "note": "Traces the eggplant through Arab and Mediterranean cooking."
+   },
+   {
+    "kind": "paper",
+    "title": "Ancient Chinese Literature Reveals Pathways of Eggplant Domestication",
+    "by": "Wang et al.",
+    "year": 2008,
+    "journal": "Annals of Botany",
+    "doi": "10.1093/aob/mcn179",
+    "note": "Chinese texts reveal how eggplant was selected over two millennia."
+   },
+   {
+    "kind": "paper",
+    "title": "Phylogeographic relationships among Asian eggplants and new perspectives on eggplant domestication",
+    "by": "Meyer et al.",
+    "year": 2012,
+    "journal": "Molecular Phylogenetics and Evolution",
+    "doi": "10.1016/j.ympev.2012.02.006",
+    "note": "Genetic evidence for multiple domestications in Asia."
+   }
+  ]
+ },
+ "mango": {
+  "about": [
+   "Mangifera indica originated in the Indo-Burmese region, where wild mangoes still grow in forests. Warschefsky and von Wettberg (2019) found two distinct gene pools: an Indian one, whose seeds each carry a single embryo, and a Southeast Asian one, whose seeds carry several, producing clones of the mother tree. That points to domestication in at least two regions. Mango has been grown in India for thousands of years and is woven into Hindu and Buddhist tradition: the courtesan Amrapali is said to have given the Buddha a mango grove.",
+   "Mughal emperors were mango connoisseurs; Akbar is said to have planted an orchard of 100,000 trees near Darbhanga. Grafting let named varieties be fixed and multiplied, and Alphonso is named for the Portuguese commander Afonso de Albuquerque, developed by grafters in Goa. Arab and Persian traders had already brought mangoes to the Swahili coast; the Portuguese carried them to Brazil and West Africa, and Spanish galleons took Philippine mangoes to Mexico.",
+   "World production is about 60 million tonnes a year in FAO's figures, which lump mangoes with guavas and mangosteens, and India grows about two-fifths while exporting little of it. The mango is the national fruit of India, Pakistan and the Philippines, and a tool of diplomacy. The strangest chapter is Chinese: in 1968 Mao passed a gift of Pakistani mangoes to factory workers, and the fruit became a Cultural Revolution relic, copied in wax and paraded through cities."
+  ],
+  "facts": [
+   {
+    "k": "Native range",
+    "v": "Indo-Burmese region"
+   },
+   {
+    "k": "Gene pools",
+    "v": "Indian (one embryo per seed) and Southeast Asian (several)"
+   },
+   {
+    "k": "World production",
+    "v": "about 60 million tonnes a year, with guavas and mangosteens"
+   },
+   {
+    "k": "Largest producer",
+    "v": "India, about two-fifths"
+   }
+  ],
+  "debates": "Whether mango was domesticated separately in India and Southeast Asia, and how far Austronesian or Arab sailors moved it before the Portuguese, are open questions.",
+  "refs": [
+   {
+    "kind": "book",
+    "title": "The Mango: Botany, Production and Uses",
+    "by": "Richard E. Litz (ed.)",
+    "year": 2009,
+    "pub": "CABI",
+    "note": "The standard scientific reference on the crop."
+   },
+   {
+    "kind": "paper",
+    "title": "Population genomic analysis of mango (Mangifera indica) suggests a complex history of domestication",
+    "by": "Warschefsky & von Wettberg",
+    "year": 2019,
+    "journal": "New Phytologist",
+    "doi": "10.1111/nph.15731",
+    "note": "Population genomics and the two gene pools of mango."
+   },
+   {
+    "kind": "paper",
+    "title": "The genome evolution and domestication of tropical fruit mango",
+    "by": "Wang et al.",
+    "year": 2020,
+    "journal": "Genome Biology",
+    "doi": "10.1186/s13059-020-01959-8",
+    "note": "The mango genome and its domestication history."
+   }
+  ]
+ },
+ "coconut": {
+  "about": [
+   "Gunn, Baudouin and Olsen (2011) genotyped over 1,300 coconuts and found two distinct populations: a Pacific one domesticated in island Southeast Asia, and an Indian Ocean one centred on southern India, Sri Lanka and the Maldives. Domestication favoured rounder nuts with more water and thinner husks, and dwarf, self-pollinating trees. Wild-type nuts are long, angular and thick-husked, built to float; a coconut can survive months at sea and still germinate, which makes it hard to tell where people carried it and where it drifted.",
+   "Austronesian sailors carried Pacific coconuts across Polynesia and west to Madagascar, where the trees show a mix of Pacific and Indian Ocean ancestry, a genetic echo of the settlers who crossed the Indian Ocean. Baudouin and colleagues (2008, 2013) argue that coconuts on Panama's Pacific coast before Columbus came from the Philippines. The Portuguese planted Indian Ocean types in West Africa and the Caribbean, and nineteenth-century copra plantations fed Europe's soap and margarine factories.",
+   "World production is about 60 million tonnes of nuts a year, mostly from Indonesia, the Philippines and India, and mostly from smallholders with ageing trees. Every part of the palm is used: coir rope from the husk, toddy and sugar from the sap, thatch from the fronds, oil and milk from the flesh. The coconut's double life as wild drifter and voyager's provision makes it one of the best natural records of how Austronesians settled half the globe."
+  ],
+  "facts": [
+   {
+    "k": "Domesticated",
+    "v": "twice: island Southeast Asia and southern India"
+   },
+   {
+    "k": "Seaworthiness",
+    "v": "can float for months and still sprout"
+   },
+   {
+    "k": "World production",
+    "v": "about 60 million tonnes of nuts a year"
+   },
+   {
+    "k": "Leading producers",
+    "v": "Indonesia, the Philippines and India"
+   }
+  ],
+  "debates": "Whether coconuts reached the Americas with human voyagers or by drift is argued, and whether any truly wild coconut populations survive is unknown.",
+  "refs": [
+   {
+    "kind": "paper",
+    "title": "Independent Origins of Cultivated Coconut (Cocos nucifera L.) in the Old World Tropics",
+    "by": "Gunn et al.",
+    "year": 2011,
+    "journal": "PLoS ONE",
+    "doi": "10.1371/journal.pone.0021143",
+    "note": "Two independent domestications of the coconut."
+   },
+   {
+    "kind": "paper",
+    "title": "Coconut (Cocos nucifera L.) DNA studies support the hypothesis of an ancient Austronesian migration from Southeast Asia to America",
+    "by": "Baudouin & Lebrun",
+    "year": 2008,
+    "journal": "Genetic Resources and Crop Evolution",
+    "doi": "10.1007/s10722-008-9362-6",
+    "note": "DNA evidence for an Austronesian route to the Americas."
+   },
+   {
+    "kind": "paper",
+    "title": "The presence of coconut in southern Panama in pre-Columbian times: clearing up the confusion",
+    "by": "Baudouin et al.",
+    "year": 2013,
+    "journal": "Annals of Botany",
+    "doi": "10.1093/aob/mct244",
+    "note": "Clears up the debate over pre-Columbian coconuts in Panama."
+   }
+  ]
+ },
+ "olive": {
+  "about": [
+   "The cultivated olive descends from the wild oleaster, Olea europaea var. sylvestris, which grows around the Mediterranean. Besnard and colleagues (2013) studied the chloroplast DNA of over 1,800 trees and placed primary domestication in the northern Levant, near today's Syria-Turkey border, with local oleasters added later as the crop moved west. People gathered wild olives long before: stones turn up at Ohalo II on the Sea of Galilee, 23,000 years ago. Galili and colleagues (1997) found olive-oil production at Kfar Samir off the Carmel coast about 7,000 years ago.",
+   "Olive oil was the Mediterranean's all-purpose fluid: food, lamp fuel, soap, medicine, perfume and athletes' skin oil. Phoenicians and Greeks planted olives as they founded colonies, and Athens protected its sacred trees by law. Rome drew oil from southern Spain on such a scale that Monte Testaccio, a hill in Rome, is built of an estimated 50 million broken oil amphorae. Arabic az-zayt gave Spanish aceite, and Spanish missionaries planted olives in California from 1769.",
+   "Spain now makes about two-fifths of the world's olive oil, most of it in Andalusia, and drought in 2022 and 2023 halved its harvest and doubled prices. Disease is the other threat: the bacterium Xylella fastidiosa, first detected in Puglia in 2013, has killed millions of Italian olive trees, some of them centuries old. The economic surprise is fraud: olive oil is among the most often adulterated foods, blended or mislabelled because consumers rarely taste the difference."
+  ],
+  "facts": [
+   {
+    "k": "Wild ancestor",
+    "v": "oleaster, Olea europaea var. sylvestris"
+   },
+   {
+    "k": "Domesticated",
+    "v": "northern Levant, by about 7,000 years ago"
+   },
+   {
+    "k": "Earliest oil production",
+    "v": "Kfar Samir, Carmel coast, about 7,000 years ago"
+   },
+   {
+    "k": "Monte Testaccio",
+    "v": "about 50 million broken Roman oil jars"
+   },
+   {
+    "k": "Leading producer",
+    "v": "Spain, about two-fifths of olive oil"
+   }
+  ],
+  "debates": "Whether the olive was domesticated once in the Levant and spread, or repeatedly from local oleasters around the Mediterranean, is still debated.",
+  "refs": [
+   {
+    "kind": "book",
+    "title": "Olives: The Life and Lore of a Noble Fruit",
+    "by": "Mort Rosenblum",
+    "year": 1996,
+    "pub": "North Point Press",
+    "note": "A journalist's tour of olive culture around the Mediterranean."
+   },
+   {
+    "kind": "book",
+    "title": "Domestication of Plants in the Old World",
+    "by": "Daniel Zohary, Maria Hopf & Ehud Weiss",
+    "year": 2012,
+    "pub": "Oxford University Press",
+    "note": "The botanical and archaeological evidence for olive domestication."
+   },
+   {
+    "kind": "paper",
+    "title": "The complex history of the olive tree: from Late Quaternary diversification of Mediterranean lineages to primary domestication in the northern Levant",
+    "by": "Besnard et al.",
+    "year": 2013,
+    "journal": "Proceedings of the Royal Society B: Biological Sciences",
+    "doi": "10.1098/rspb.2012.2833",
+    "note": "Genetic evidence for domestication in the northern Levant."
+   },
+   {
+    "kind": "paper",
+    "title": "Evidence for Earliest Olive-Oil Production in Submerged Settlements off the Carmel Coast, Israel",
+    "by": "Galili et al.",
+    "year": 1997,
+    "journal": "Journal of Archaeological Science",
+    "doi": "10.1006/jasc.1997.0193",
+    "note": "Olive-oil production 7,000 years ago off the Carmel coast."
+   }
+  ]
+ },
+ "sorghum": {
+  "about": [
+   "Sorghum was domesticated from a wild African grass. Winchell and colleagues (2017) found impressions of domesticated sorghum spikelets in pottery of the Butana Group in eastern Sudan, about 3500 to 3000 BCE. Pearl millet appears in domesticated form in the Tilemsi Valley of Mali about 2500 BCE (Manning and colleagues, 2011). In northern China, broomcorn and foxtail millets were the first grains: Lu and colleagues (2009) report broomcorn millet at Cishan perhaps 10,000 years ago. Millets, not rice, fed the first Yellow River states.",
+   "Sorghum crossed the Arabian Sea to India in the second millennium BCE and became jowar, then moved on to China. Broomcorn millet travelled west across the Eurasian steppe to Europe in the second millennium BCE. Sorghum crossed the Atlantic with the slave trade, and in the American South its sweet varieties were boiled into syrup. In China, sorghum became the base of baijiu, the most consumed spirit in the world by volume.",
+   "The world grows about 60 million tonnes of sorghum and about 30 million of millets a year. In the Sahel and India they are food for hundreds of millions, while in the United States sorghum is mostly animal feed and ethanol. These C4 grasses use water efficiently and tolerate heat and drought, and the United Nations named 2023 the International Year of Millets to promote them as climate-resilient crops. In much of Africa, sorghum beer is also a social currency, brewed to pay neighbours for shared labour."
+  ],
+  "facts": [
+   {
+    "k": "Sorghum domesticated",
+    "v": "eastern Sudan, c. 3500 to 3000 BCE"
+   },
+   {
+    "k": "Pearl millet domesticated",
+    "v": "Tilemsi Valley, Mali, c. 2500 BCE"
+   },
+   {
+    "k": "Broomcorn millet",
+    "v": "northern China, perhaps 10,000 years ago"
+   },
+   {
+    "k": "World production",
+    "v": "about 60 million tonnes of sorghum, 30 million of millets"
+   },
+   {
+    "k": "Photosynthesis",
+    "v": "C4, efficient in heat and drought"
+   }
+  ],
+  "debates": "How long sorghum was cultivated before it looked domesticated, when it reached India, and whether broomcorn millet really dates to 10,000 years ago are all contested.",
+  "refs": [
+   {
+    "kind": "book",
+    "title": "Lost Crops of Africa, Volume I: Grains",
+    "by": "National Research Council",
+    "year": 1996,
+    "pub": "National Academy Press",
+    "note": "Africa's native grains and their untapped potential."
+   },
+   {
+    "kind": "paper",
+    "title": "Evidence for Sorghum Domestication in Fourth Millennium BC Eastern Sudan: Spikelet Morphology from Ceramic Impressions of the Butana Group",
+    "by": "Winchell et al.",
+    "year": 2017,
+    "journal": "Current Anthropology",
+    "doi": "10.1086/693898",
+    "note": "Domesticated sorghum impressions from eastern Sudan."
+   },
+   {
+    "kind": "paper",
+    "title": "4500-Year old domesticated pearl millet (Pennisetum glaucum) from the Tilemsi Valley, Mali: new insights into an alternative cereal domestication pathway",
+    "by": "Manning et al.",
+    "year": 2011,
+    "journal": "Journal of Archaeological Science",
+    "doi": "10.1016/j.jas.2010.09.007",
+    "note": "Domesticated pearl millet 4,500 years ago in Mali."
+   },
+   {
+    "kind": "paper",
+    "title": "Earliest domestication of common millet (Panicum miliaceum) in East Asia extended to 10,000 years ago",
+    "by": "Lu et al.",
+    "year": 2009,
+    "journal": "Proceedings of the National Academy of Sciences",
+    "doi": "10.1073/pnas.0900158106",
+    "note": "Broomcorn millet in northern China 10,000 years ago."
+   }
+  ]
+ },
+ "squash": {
+  "about": [
+   "Cucurbita includes five domesticated species, tamed independently in different parts of the Americas (Kates and colleagues, 2017). Seeds of Cucurbita pepo from Guilá Naquitz cave in Oaxaca, dated directly to about 10,000 years ago, are among the earliest domesticated plants in the Americas (Smith, 1997), older than maize there. Wild gourds are bitter with cucurbitacins and were probably first valued for their seeds and as containers and floats. Larger fruits, thinner rinds and paler, non-bitter flesh followed under cultivation.",
+   "Cucurbita pepo was domesticated a second time in eastern North America about 5,000 years ago, part of the Eastern Agricultural Complex. Cucurbita maxima came from South America, near today's Argentina and Uruguay, and Cucurbita moschata from northern South America or Mesoamerica. With maize and beans, squash formed the Three Sisters. Squashes reached Europe quickly, illustrated in German herbals of the 1540s; the Portuguese carried them to Japan, where kabocha takes its name from Cambodia. Haiti's soup joumou celebrates independence every January 1.",
+   "The world grows about 23 million tonnes of pumpkins, squash and gourds a year, with China and India as the largest growers. In North America, Irish and Scottish immigrants transferred the custom of carving turnips at Halloween to the larger pumpkin. Competitive growers now push Atlantic Giant pumpkins past 1,200 kilograms. The surprise is ecological: wild squashes may have depended on extinct mastodons and ground sloths for seed dispersal, and people may have rescued them by planting them."
+  ],
+  "facts": [
+   {
+    "k": "Domesticated species",
+    "v": "five, each tamed separately"
+   },
+   {
+    "k": "Oldest",
+    "v": "Cucurbita pepo, Oaxaca, about 10,000 years ago"
+   },
+   {
+    "k": "Second pepo domestication",
+    "v": "eastern North America, c. 5,000 years ago"
+   },
+   {
+    "k": "World production",
+    "v": "about 23 million tonnes a year, with gourds"
+   },
+   {
+    "k": "Heaviest pumpkin",
+    "v": "about 1,250 kilograms (2023)"
+   }
+  ],
+  "debates": "Whether wild squashes survived the end of the Ice Age only because people grew them, and how many times C. pepo was domesticated, are debated.",
+  "refs": [
+   {
+    "kind": "book",
+    "title": "The Compleat Squash: A Passionate Grower's Guide to Pumpkins, Squashes, and Gourds",
+    "by": "Amy Goldman",
+    "year": 2004,
+    "pub": "Artisan",
+    "note": "A richly illustrated guide to heirloom varieties and their history."
+   },
+   {
+    "kind": "paper",
+    "title": "The Initial Domestication of Cucurbita pepo in the Americas 10,000 Years Ago",
+    "by": "Smith",
+    "year": 1997,
+    "journal": "Science",
+    "doi": "10.1126/science.276.5314.932",
+    "note": "Directly dated squash seeds 10,000 years old from Oaxaca."
+   },
+   {
+    "kind": "paper",
+    "title": "Evolutionary and domestication history of Cucurbita (pumpkin and squash) species inferred from 44 nuclear loci",
+    "by": "Kates et al.",
+    "year": 2017,
+    "journal": "Molecular Phylogenetics and Evolution",
+    "doi": "10.1016/j.ympev.2017.03.002",
+    "note": "The evolutionary history of all Cucurbita species."
+   }
+  ]
+ },
+ "beans": {
+  "about": [
+   "Wild common beans, Phaseolus vulgaris, grow from northern Mexico to Argentina. Bitocchi and colleagues (2012) argue the species itself originated in Mesoamerica, and Schmutz and colleagues (2014) confirmed two independent domestications from separate gene pools, Mesoamerican and Andean, each selecting for pods that do not shatter, larger seeds and bushier plants. Relatives such as lima, runner and tepary beans were domesticated separately. Beans fix nitrogen in the soil, and with maize they provide complementary amino acids, a partnership at the heart of American farming.",
+   "Europe adopted beans quickly because they resembled the familiar fava bean and cowpea; the French haricot may derive from the Nahuatl ayacotl. Tuscans became known as bean-eaters, and the New World bean replaced older legumes in dishes such as cassoulet. Brazilian feijoada, Boston's baked beans, Punjabi rajma and Kashmir's red beans followed. In 1901 the London department store Fortnum and Mason began selling Heinz baked beans in tomato sauce, launching a British habit.",
+   "The world grows about 28 million tonnes of dry beans a year (FAO counts several species together), with India, Brazil and Myanmar among the leaders. Beans are the protein of the poor in much of Latin America and East Africa: Rwandans and Burundians eat some of the most beans per person on Earth. The surprising angle is agronomic: by fixing nitrogen, beans fertilise the fields they grow in, which is why the milpa of maize, beans and squash could be farmed for millennia."
+  ],
+  "facts": [
+   {
+    "k": "Wild ancestor",
+    "v": "wild Phaseolus vulgaris"
+   },
+   {
+    "k": "Domesticated",
+    "v": "twice, in Mesoamerica and the Andes"
+   },
+   {
+    "k": "World production",
+    "v": "about 28 million tonnes of dry beans a year"
+   },
+   {
+    "k": "Soil",
+    "v": "fixes nitrogen through root bacteria"
+   }
+  ],
+  "debates": "Where the wild species originated, Mesoamerica, the Andes or Ecuador and northern Peru, and how old each domestication is, remain argued.",
+  "refs": [
+   {
+    "kind": "book",
+    "title": "Beans: A History",
+    "by": "Ken Albala",
+    "year": 2007,
+    "pub": "Berg",
+    "note": "A global history of beans in cooking and culture."
+   },
+   {
+    "kind": "book",
+    "title": "The Columbian Exchange: Biological and Cultural Consequences of 1492",
+    "by": "Alfred W. Crosby",
+    "year": 1972,
+    "pub": "Greenwood Press",
+    "note": "Beans among the American crops that remade Old World diets."
+   },
+   {
+    "kind": "paper",
+    "title": "A reference genome for common bean and genome-wide analysis of dual domestications",
+    "by": "Schmutz et al.",
+    "year": 2014,
+    "journal": "Nature Genetics",
+    "doi": "10.1038/ng.3008",
+    "note": "The bean genome and its two domestications."
+   },
+   {
+    "kind": "paper",
+    "title": "Mesoamerican origin of the common bean (Phaseolus vulgaris L.) is revealed by sequence data",
+    "by": "Bitocchi et al.",
+    "year": 2012,
+    "journal": "Proceedings of the National Academy of Sciences",
+    "doi": "10.1073/pnas.1108973109",
+    "note": "Sequence data pointing to a Mesoamerican origin."
+   }
+  ]
+ },
+ "turkey": {
+  "about": [
+   "The wild turkey, Meleagris gallopavo, ranges across North America; its cousin the ocellated turkey of Yucatán was never domesticated. Thornton and colleagues (2012) identified turkeys of the south Mexican subspecies at El Mirador in Guatemala, about 300 BCE to 100 CE, outside their wild range, evidence of domestication in central Mexico and trade. Speller and colleagues (2010) found that turkeys of the ancestral Puebloans in the US Southwest form a distinct lineage, suggesting a second domestication, first perhaps for feathers rather than meat.",
+   "Spaniards shipped Mexican turkeys to Spain by the 1520s, and they spread across Europe within decades, replacing peacock and goose at feasts. Confusion with the African guinea fowl, traded by Levant merchants, gave the bird its English name, while the French dinde and Turkish hindi both point to India. English colonists then brought domestic European turkeys back to North America. Lincoln's national Thanksgiving of 1863 fixed it as an American holiday food.",
+   "The world produces about 6 million tonnes of turkey meat a year, with the United States the largest producer, and Israelis eat some of the most turkey per person. The commercial Broad Breasted White has such a heavy breast that males cannot mate naturally; nearly all are bred by artificial insemination. The anthropological surprise is in the Southwest, where Puebloan people wove turkey-feather blankets and buried birds with care, suggesting turkeys were valued as ritual and craft animals long before they were dinner."
+  ],
+  "facts": [
+   {
+    "k": "Wild ancestor",
+    "v": "Meleagris gallopavo"
+   },
+   {
+    "k": "Domesticated",
+    "v": "south-central Mexico, before 300 BCE"
+   },
+   {
+    "k": "Reached Europe",
+    "v": "1520s, through Spain"
+   },
+   {
+    "k": "World production",
+    "v": "about 6 million tonnes of meat a year"
+   },
+   {
+    "k": "Breeding",
+    "v": "commercial birds rely on artificial insemination"
+   }
+  ],
+  "debates": "Whether Southwest turkeys were a separate domestication, and whether early domestic turkeys were kept mainly for feathers and ritual, are debated.",
+  "refs": [
+   {
+    "kind": "book",
+    "title": "The Turkey: An American Story",
+    "by": "Andrew F. Smith",
+    "year": 2006,
+    "pub": "University of Illinois Press",
+    "note": "The bird's history from Mexico to Thanksgiving."
+   },
+   {
+    "kind": "book",
+    "title": "The Columbian Exchange: Biological and Cultural Consequences of 1492",
+    "by": "Alfred W. Crosby",
+    "year": 1972,
+    "pub": "Greenwood Press",
+    "note": "The turkey as one of the few American animals to cross to Europe."
+   },
+   {
+    "kind": "paper",
+    "title": "Ancient mitochondrial DNA analysis reveals complexity of indigenous North American turkey domestication",
+    "by": "Speller et al.",
+    "year": 2010,
+    "journal": "Proceedings of the National Academy of Sciences",
+    "doi": "10.1073/pnas.0909724107",
+    "note": "Ancient DNA shows a separate Southwest turkey lineage."
+   },
+   {
+    "kind": "paper",
+    "title": "Earliest Mexican Turkeys (Meleagris gallopavo) in the Maya Region: Implications for Pre-Hispanic Animal Trade and the Timing of Turkey Domestication",
+    "by": "Thornton et al.",
+    "year": 2012,
+    "journal": "PLoS ONE",
+    "doi": "10.1371/journal.pone.0042630",
+    "note": "The earliest domestic turkeys in the Maya region."
+   }
+  ]
+ },
+ "saffron": {
+  "about": [
+   "Saffron is the dried stigmas of Crocus sativus, a sterile triploid that cannot set seed and spreads only by corms dug up and replanted by hand. Nemati and colleagues (2019) and Schmidt and colleagues (2019) showed it arose from the wild Crocus cartwrightianus, most probably in Attica in Greece, from a cross between two forms of that one species. Every saffron crocus on Earth is therefore close to a single clone. Bronze Age frescoes at Akrotiri on Thera, about 1600 BCE, show women gathering crocus stigmas.",
+   "Persia, especially Khorasan, became the great saffron land, and the word comes from Arabic za'faran. Kashmir grew it at Pampore by the early medieval period, and Arabs planted it in Spain's La Mancha. In medieval Europe saffron was so valuable that Nuremberg burned adulterers alive in the fifteenth century. England grew it at Saffron Walden, Milan coloured risotto with it, and Pennsylvania Germans and Swedes baked it into breads.",
+   "Iran grows about nine-tenths of the world's saffron. Each flower yields three red stigmas, so a kilogram takes about 150,000 flowers, picked at dawn in a few autumn weeks, which makes saffron the costliest spice by weight. Its colour comes from crocin, a rare water-soluble carotenoid. In Afghanistan, development agencies have promoted saffron as an alternative to opium poppy, a crop that rewards the same scarce hand labour."
+  ],
+  "facts": [
+   {
+    "k": "Plant",
+    "v": "Crocus sativus, a sterile triploid"
+   },
+   {
+    "k": "Wild ancestor",
+    "v": "Crocus cartwrightianus, Greece"
+   },
+   {
+    "k": "Flowers per kilogram",
+    "v": "about 150,000"
+   },
+   {
+    "k": "Leading producer",
+    "v": "Iran, about nine-tenths"
+   },
+   {
+    "k": "Colour",
+    "v": "crocin"
+   }
+  ],
+  "debates": "Where and when the triploid arose is debated: genetics now favour Attica, but Iranian and other origins were long argued.",
+  "refs": [
+   {
+    "kind": "book",
+    "title": "Secrets of Saffron: The Vagabond Life of the World's Most Seductive Spice",
+    "by": "Pat Willard",
+    "year": 2001,
+    "pub": "Beacon Press",
+    "note": "A cultural history of saffron across continents."
+   },
+   {
+    "kind": "paper",
+    "title": "Saffron (Crocus sativus) is an autotriploid that evolved in Attica (Greece) from wild Crocus cartwrightianus",
+    "by": "Nemati et al.",
+    "year": 2019,
+    "journal": "Molecular Phylogenetics and Evolution",
+    "doi": "10.1016/j.ympev.2019.03.022",
+    "note": "Saffron's origin from wild Crocus cartwrightianus in Attica."
+   },
+   {
+    "kind": "paper",
+    "title": "Adding color to a century‐old enigma: multi‐color chromosome identification unravels the autotriploid nature of saffron (Crocus sativus) as a hybrid of wild Crocus cartwrightianus cytotypes",
+    "by": "Schmidt et al.",
+    "year": 2019,
+    "journal": "New Phytologist",
+    "doi": "10.1111/nph.15715",
+    "note": "Chromosome painting reveals saffron's hybrid origin."
+   }
+  ]
+ }
+}

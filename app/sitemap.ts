@@ -1,4 +1,5 @@
 import type { MetadataRoute } from 'next';
+import { CATALOG } from '@/lib/catalog';
 import { FOODS } from '@/lib/foods';
 import { siteUrl } from '@/lib/site';
 
@@ -14,6 +15,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly' as const,
       priority: 0.8,
       images: [`${base}/${f.id}/opengraph-image`],
+    })),
+    ...CATALOG.items.map((i) => ({
+      url: `${base}/explore/${i.id}`,
+      lastModified: BUILT,
+      changeFrequency: 'monthly' as const,
+      priority: 0.6,
     })),
   ];
 }

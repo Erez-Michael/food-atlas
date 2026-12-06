@@ -3,7 +3,7 @@
 // this file with ?v=<build id>, which names the cache, so each deploy drops the previous one.
 const VERSION = new URL(self.location.href).searchParams.get('v') || 'dev';
 const CACHE = `food-atlas-${VERSION}`;
-const SHELL = ['/', '/countries-110m.json', '/manifest.webmanifest', '/icons/icon-192.png', '/icons/icon-512.png'];
+const SHELL = ['/', '/countries-110m.json', '/data/catalog.json', '/data/more.json', '/logo.svg', '/manifest.webmanifest', '/icons/icon-192.png', '/icons/icon-512.png'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
@@ -43,7 +43,7 @@ self.addEventListener('fetch', (event) => {
   event.respondWith((async () => {
     try {
       const res = await fetch(req);
-      if (res.ok && req.mode === 'navigate') (await caches.open(CACHE)).put(req, res.clone());
+      if (res.ok && (req.mode === 'navigate' || url.pathname.startsWith('/data/'))) (await caches.open(CACHE)).put(req, res.clone());
       return res;
     } catch {
       const hit = await caches.match(req, { ignoreSearch: req.mode !== 'navigate' });

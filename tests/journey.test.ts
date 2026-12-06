@@ -43,4 +43,8 @@ describe('textOn', () => {
     expect(textOn('#6b4226')).toBe('#ffffff');
     expect(textOn('#b3261e')).toBe('#ffffff');
   });
+
+  it('gives large buttons in tomato red white text, as the design does', () => {
+    expect(textOn('#d8402b')).toBe('#ffffff');
+  });
 });

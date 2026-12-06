@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { FOODS } from '../lib/foods';
-import { foodJsonLd, siteJsonLd } from '../lib/seo';
+import { foodJsonLd, itemJsonLd, siteJsonLd } from '../lib/seo';
+import { CATALOG, itemTitle } from '../lib/catalog';
 
 const base = new URL('https://atlas.example');
 
@@ -30,5 +31,30 @@ describe('structured data', () => {
   it('escapes markup so the JSON can sit in a script tag', async () => {
     const { jsonLdScript } = await import('../lib/seo');
     expect(jsonLdScript({ a: '</script><b>' })).not.toContain('</script>');
+  });
+});
+
+describe('catalogue pages', () => {
+  const parsley = CATALOG.items.find((i) => i.id === 'parsley');
+  if (!parsley) throw new Error('parsley missing from the catalogue');
+  const graph = itemJsonLd(parsley, new URL('https://atlas.test'));
+  const article = graph['@graph'][0] as Record<string, unknown>;
+
+  it('describes the food as an article at its own address', () => {
+    expect(article['@type']).toBe('Article');
+    expect(article.url).toBe('https://atlas.test/explore/parsley');
+    expect(article.headline).toBe(itemTitle(parsley));
+  });
+
+  it('cites its sources, linking papers by DOI', () => {
+    const cites = article.citation as Array<Record<string, unknown>>;
+    expect(cites.length).toBe(parsley.refs.length);
+    for (const r of cites) expect(['Book', 'ScholarlyArticle']).toContain(r['@type']);
+    const papers = cites.filter((c) => c['@type'] === 'ScholarlyArticle');
+    for (const p of papers) expect(String(p.url)).toMatch(/^https:\/\/doi\.org\/10\./);
+  });
+
+  it('places the origin and every variety on the map', () => {
+    expect((article.spatialCoverage as unknown[]).length).toBe(1 + parsley.varieties.length);
   });
 });

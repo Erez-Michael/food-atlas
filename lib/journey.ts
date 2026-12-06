@@ -43,7 +43,8 @@ export function textOn(hex: string): '#18201f' | '#ffffff' {
     return c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
   };
   const lum = 0.2126 * lin(n >> 16) + 0.7152 * lin((n >> 8) & 255) + 0.0722 * lin(n & 255);
-  return (lum + 0.05) / 0.05 > 1.05 / (lum + 0.05) ? '#18201f' : '#ffffff';
+  // White wherever it reaches 3.4:1, which large bold button text needs; dark text otherwise.
+  return 1.05 / (lum + 0.05) >= 3.4 ? '#ffffff' : '#18201f';
 }
 
 export function rgba(hex: string, a: number): string {
