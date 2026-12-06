@@ -1,0 +1,94 @@
+/* A botanist's specimen chart: the plant pinned to a globe, its route inked port by port.
+   Sea green ocean, bone land, each route in the food's own colour. */
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#fbfaf7, #0f1716);
+  --ink: light-dark(#18201f, #ecefe9);
+  --mute: light-dark(#4d5a58, #a9b5b1);
+  --line: light-dark(#dcdcd3, #26332f);
+  --panel: light-dark(#ffffff, #141e1c);
+  --sea: light-dark(#17434a, #0c2a2f);
+  --acc: #d8402b;
+  --accsoft: light-dark(#fbe4df, #3a1a15);
+  --side: 420px;
+}
+* { box-sizing: border-box; min-width: 0; }
+html, body { height: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.55 Figtree, system-ui, sans-serif; overflow-x: clip; }
+h1, h2, h3 { font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; line-height: 1.05; margin: 0; text-wrap: balance; }
+button { font: inherit; color: inherit; }
+button:focus-visible, a:focus-visible, li:focus-visible { outline: 3px solid var(--acc); outline-offset: 2px; }
+
+.app { display: grid; grid-template-columns: minmax(0, 1fr) var(--side); height: 100dvh; }
+.stage { position: relative; overflow: hidden; background: radial-gradient(120% 90% at 30% 20%, color-mix(in srgb, var(--sea) 55%, var(--bg)), var(--sea) 70%); }
+#globe { position: absolute; inset: 0; }
+.brand { position: absolute; top: max(18px, env(safe-area-inset-top)); left: max(20px, env(safe-area-inset-left)); z-index: 2; color: #eef3ef; }
+.brand a { color: inherit; text-decoration: none; }
+.brand h1 { font-size: clamp(26px, 3.2vw, 40px); }
+.brand p { margin: 4px 0 0; font-size: 14px; opacity: .85; pointer-events: none; }
+.loading { position: absolute; inset: 0; display: grid; place-items: center; color: #dfe9e5; font-size: 15px; }
+
+.stopcard { position: absolute; left: 20px; bottom: max(20px, env(safe-area-inset-bottom)); z-index: 2; max-width: min(440px, calc(100% - 40px)); background: color-mix(in srgb, var(--panel) 92%, transparent); backdrop-filter: blur(8px); border-radius: 14px; padding: 14px 16px; box-shadow: 0 10px 30px rgb(0 0 0 / .25); }
+.stopcard .yr { font-weight: 700; font-size: 14px; display: flex; align-items: center; gap: 8px; }
+.stopcard .yr i { width: 10px; height: 10px; border-radius: 50%; background: var(--c); flex: none; }
+.stopcard h3 { font-size: 22px; margin: 2px 0 4px; }
+.stopcard p { margin: 0; font-size: 15px; color: var(--mute); }
+
+.side { display: flex; flex-direction: column; background: var(--panel); border-left: 1px solid var(--line); height: 100dvh; overflow-y: auto; padding-bottom: env(safe-area-inset-bottom); }
+
+/* Home: the shelf of foods */
+.home { padding: 22px 20px 30px; }
+.home h2 { font-size: 34px; }
+.home > p { margin: 10px 0 18px; color: var(--mute); }
+.home h3 { font-family: Figtree, system-ui, sans-serif; font-weight: 700; font-size: 14px; color: var(--mute); margin: 18px 0 8px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 8px; }
+.food-btn { display: grid; grid-template-columns: 14px minmax(0, 1fr); gap: 2px 10px; align-items: center; text-align: left; border: 1px solid var(--line); background: none; border-radius: 12px; padding: 10px 12px; min-height: 56px; cursor: pointer; }
+.food-btn:hover { border-color: var(--c); background: color-mix(in srgb, var(--c) 10%, transparent); }
+.food-btn i { width: 14px; height: 14px; border-radius: 50%; background: var(--c); grid-row: span 2; }
+.food-btn b { font-weight: 600; font-size: 15px; line-height: 1.2; }
+.food-btn small { color: var(--mute); font-size: 13px; line-height: 1.2; }
+
+/* Journey */
+.top { display: flex; align-items: center; gap: 8px; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+.top button { min-height: 44px; border: 1px solid var(--line); background: none; border-radius: 10px; padding: 0 14px; cursor: pointer; font-weight: 600; }
+.top .sp { flex: 1; }
+.food { padding: 18px 18px 8px; }
+.food h2 { font-size: 38px; display: flex; align-items: center; gap: 12px; }
+.food h2 i { width: 16px; height: 16px; border-radius: 50%; background: var(--c); flex: none; }
+.food .sci { font-style: italic; color: var(--mute); font-size: 14px; margin-top: 4px; }
+.food .intro { margin: 10px 0 0; font-size: 15.5px; }
+.ctl { display: flex; align-items: center; gap: 8px; padding: 12px 18px; border-bottom: 1px solid var(--line); background: var(--panel); position: sticky; top: 0; z-index: 2; }
+.ctl button { min-height: 44px; min-width: 44px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel); cursor: pointer; padding: 0 14px; font-weight: 600; }
+.ctl .play { background: var(--c); color: var(--on-c, #fff); border-color: var(--c); flex: 1; }
+.prog { height: 3px; background: var(--line); margin: 0 18px; }
+.prog b { display: block; height: 100%; background: var(--c); width: 0; transition: width .4s; }
+.log { list-style: none; margin: 0; padding: 6px 0 20px; }
+.log li { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 12px; padding: 12px 18px; cursor: pointer; border-left: 3px solid transparent; opacity: .55; transition: opacity .3s, background .3s; }
+.log li.seen { opacity: 1; }
+.log li.on { background: color-mix(in srgb, var(--c) 12%, transparent); border-left-color: var(--c); opacity: 1; }
+.log .y { font-weight: 700; font-size: 14px; color: var(--mute); text-align: right; line-height: 1.3; padding-top: 3px; }
+.log li.on .y { color: var(--ink); }
+.log h3 { font-size: 19px; }
+.log .pl { font-size: 13px; color: var(--mute); margin: 2px 0 4px; }
+.log p { margin: 0; font-size: 15px; }
+.log .dish { margin-top: 6px; font-size: 13.5px; color: var(--mute); }
+.log .dish b { color: var(--ink); font-weight: 600; }
+.note { font-size: 13px; color: var(--mute); padding: 0 18px 18px; }
+
+@media (max-width: 860px) {
+  .app { display: block; height: auto; }
+  .stage { position: sticky; top: 0; height: 50dvh; z-index: 3; }
+  .side { height: auto; border-left: 0; overflow: visible; }
+  .ctl { top: 50dvh; }
+  .stopcard { left: 10px; right: 10px; bottom: 10px; max-width: none; padding: 10px 12px; }
+  .stopcard h3 { font-size: 18px; }
+  .stopcard p { display: none; }
+  .brand { top: max(10px, env(safe-area-inset-top)); left: 12px; }
+  .brand p { display: none; }
+}
+@media (max-width: 420px) {
+  .log li { grid-template-columns: 70px minmax(0, 1fr); }
+  .food h2 { font-size: 32px; }
+  .grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) { .log li, .prog b { transition: none; } }
