@@ -74,13 +74,31 @@ button:focus-visible, a:focus-visible, li:focus-visible { outline: 3px solid var
 .log p { margin: 0; font-size: 15px; }
 .log .dish { margin-top: 6px; font-size: 13.5px; color: var(--mute); }
 .log .dish b { color: var(--ink); font-weight: 600; }
-.note { font-size: 13px; color: var(--mute); padding: 0 18px 18px; }
+.credits { margin-top: auto; border-top: 1px solid var(--line); padding: 16px 18px 20px; font-size: 13px; color: var(--mute); line-height: 1.5; }
+.credits b { display: block; margin-bottom: 4px; color: var(--ink); font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 18px; }
+.credits p { margin: 0 0 6px; }
+.credits a { color: inherit; }
+
+/* Phone journey bar: the controls sit in thumb reach instead of scrolling with the story. */
+.mbar { display: none; }
 
 @media (max-width: 860px) {
   .app { display: block; height: auto; }
   .stage { position: sticky; top: 0; height: 50dvh; z-index: 3; }
   .side { height: auto; border-left: 0; overflow: visible; }
-  .ctl { top: 50dvh; }
+  .ctl, .prog { display: none; }
+  .side.has-bar { padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
+  .mbar { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); position: fixed; left: 0; right: 0; bottom: 0; z-index: 5; background: color-mix(in srgb, var(--panel) 94%, transparent); backdrop-filter: blur(12px); border-top: 1px solid var(--line); padding: 6px max(8px, env(safe-area-inset-left)) calc(6px + env(safe-area-inset-bottom)) max(8px, env(safe-area-inset-right)); }
+  .mbar a, .mbar button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-height: 56px; border: 0; background: none; border-radius: 12px; font: 600 12.5px/1.2 Figtree, system-ui, sans-serif; color: var(--mute); text-decoration: none; cursor: pointer; }
+  .mbar svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .mbar a:active, .mbar button:active { background: var(--line); }
+  .mbar a:focus-visible, .mbar button:focus-visible { outline: 3px solid var(--c); outline-offset: -3px; }
+  .mbar button:disabled { opacity: .35; cursor: default; }
+  .mbar .pill { display: grid; place-items: center; width: 52px; height: 34px; border-radius: 999px; background: var(--c); color: var(--on-c); }
+  .mbar .pill svg { fill: currentColor; stroke: none; }
+  .mbar em { font-style: normal; color: var(--ink); }
+  .mprog { position: absolute; left: 0; right: 0; top: -1px; height: 3px; }
+  .mprog b { display: block; height: 100%; width: 0; background: var(--c); transition: width .4s; }
   .stopcard { left: 10px; right: 10px; bottom: 10px; max-width: none; padding: 10px 12px; }
   .stopcard h3 { font-size: 18px; }
   .stopcard p { display: none; }
@@ -92,4 +110,4 @@ button:focus-visible, a:focus-visible, li:focus-visible { outline: 3px solid var
   .food h2 { font-size: 32px; }
   .grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
 }
-@media (prefers-reduced-motion: reduce) { .log li, .prog b { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .log li, .prog b, .mprog b { transition: none; } }

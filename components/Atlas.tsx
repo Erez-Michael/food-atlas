@@ -238,7 +238,7 @@ export function Atlas(): ReactElement {
         )}
       </section>
 
-      <aside className="side" style={sideStyle}>
+      <aside className={food ? 'side has-bar' : 'side'} style={sideStyle}>
         {!food ? (
           <div className="home">
             <h2>Where did your dinner come from?</h2>
@@ -297,10 +297,50 @@ export function Atlas(): ReactElement {
                 </li>
               ))}
             </ol>
-            <div className="note">Dates are approximate. Stories marked “legend” are popular but unproven.</div>
           </>
         )}
+        <Credits />
       </aside>
+
+      {food && (
+        <nav className="mbar" aria-label="Journey controls" style={sideStyle}>
+          <div className="mprog"><b style={{ width: `${((cur + 1) / stops.length) * 100}%` }} /></div>
+          <Link href="/">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5" /><rect x="14" y="4" width="6" height="6" rx="1.5" /><rect x="4" y="14" width="6" height="6" rx="1.5" /><rect x="14" y="14" width="6" height="6" rx="1.5" /></svg>
+            Foods
+          </Link>
+          <button type="button" onClick={() => pickStop(cur - 1)} disabled={cur <= 0}>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+            Back
+          </button>
+          <button type="button" className="mplay" onClick={togglePlay} aria-label={playing ? 'Pause journey' : 'Play journey'}>
+            <span className="pill">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                {playing ? <path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" /> : <path d="M8 5.5v13l10.5-6.5z" />}
+              </svg>
+            </span>
+            <em>{playing ? 'Pause' : cur >= stops.length - 1 ? 'Replay' : 'Play'}</em>
+          </button>
+          <button type="button" onClick={() => pickStop(cur + 1)} disabled={cur >= stops.length - 1}>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+            Next
+          </button>
+        </nav>
+      )}
     </div>
+  );
+}
+
+function Credits(): ReactElement {
+  return (
+    <footer className="credits">
+      <b>Food Atlas</b>
+      <p>Dates are approximate. Stories marked “legend” are popular but unproven.</p>
+      <p>
+        Country shapes from <a href="https://www.naturalearthdata.com/">Natural Earth</a> via{' '}
+        <a href="https://github.com/topojson/world-atlas">world-atlas</a>. Globe by{' '}
+        <a href="https://github.com/vasturiano/globe.gl">globe.gl</a>.
+      </p>
+    </footer>
   );
 }
