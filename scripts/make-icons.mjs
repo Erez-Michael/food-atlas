@@ -1,30 +1,62 @@
-// Renders the app icons from one SVG. Run with `npm run icons` where Playwright is installed.
+// Renders every icon from assets/icon.svg (large sizes) and assets/icon-small.svg (16-48px, where
+// the detailed globe turns to mush). Run with `npm run icons` where Playwright is installed.
+import { readFileSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
 
 const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
-const out = (name) => fileURLToPath(new URL(`../public/icons/${name}`, import.meta.url));
+const path = (p) => fileURLToPath(new URL(`../${p}`, import.meta.url));
+const big = readFileSync(path('assets/icon.svg'), 'utf8');
+const small = readFileSync(path('assets/icon-small.svg'), 'utf8');
+const SEA = '#17434a';
 
-const svg = (pad) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" fill="#17434a"/>
-  <g transform="translate(256 256) scale(${1 - pad}) translate(-256 -256)">
-    <clipPath id="g"><circle cx="256" cy="256" r="186"/></clipPath>
-    <circle cx="256" cy="256" r="190" fill="#1d5560" stroke="#bfe3dc" stroke-width="10"/>
-    <g clip-path="url(#g)"><path d="M120 300c40-30 90-20 120 0s60 40 100 10c20-15 40-15 60-5v40c-30 60-90 100-150 100-70 0-120-40-150-100z" fill="#ece8dc"/>
-    <path d="M150 170c30-40 80-50 110-30 20 15 10 40 40 45 30 5 50-20 70 0" fill="none" stroke="#ece8dc" stroke-width="26" stroke-linecap="round"/></g>
-    <path d="M140 330C170 160 330 120 380 200" fill="none" stroke="#d8402b" stroke-width="16" stroke-linecap="round" stroke-dasharray="1 30"/>
-    <circle cx="140" cy="330" r="22" fill="#d8402b"/>
-    <circle cx="380" cy="200" r="30" fill="#d8402b"/>
-    <path d="M372 172c6-10 16-12 22-8m-22 8c-8-8-18-8-24-2" stroke="#5d8a3a" stroke-width="8" fill="none" stroke-linecap="round"/>
-  </g>
-</svg>`;
+// scale: how much of the square the globe fills; bg: square background colour or null for transparent.
+const TARGETS = [
+  { file: 'public/icons/icon-192.png', size: 192, svg: big, scale: 0.9, bg: SEA },
+  { file: 'public/icons/icon-512.png', size: 512, svg: big, scale: 0.9, bg: SEA },
+  { file: 'public/icons/icon-maskable-512.png', size: 512, svg: big, scale: 0.66, bg: SEA },
+  { file: 'public/icons/apple-touch-icon.png', size: 180, svg: big, scale: 0.84, bg: SEA },
+  { file: 'app/apple-icon.png', size: 180, svg: big, scale: 0.84, bg: SEA },
+  { file: 'public/icons/favicon-96.png', size: 96, svg: big, scale: 1, bg: null },
+  { file: 'public/icons/favicon-48.png', size: 48, svg: small, scale: 1, bg: null },
+];
+const ICO_SIZES = [16, 32, 48];
+
+async function render(page, { size, svg, scale, bg, mono }) {
+  await page.setViewportSize({ width: size, height: size });
+  const filter = mono ? 'filter:brightness(0) invert(1);' : '';
+  await page.setContent(`<style>html,body{margin:0;background:transparent}
+    div{width:${size}px;height:${size}px;display:grid;place-items:center;background:${bg ?? 'transparent'}}
+    svg{width:${size * scale}px;height:${size * scale}px;${filter}}</style><div>${svg}</div>`);
+  return page.screenshot({ omitBackground: !bg, clip: { x: 0, y: 0, width: size, height: size } });
+}
+
+function ico(pngs) {
+  const header = Buffer.alloc(6 + 16 * pngs.length);
+  header.writeUInt16LE(0, 0);
+  header.writeUInt16LE(1, 2);
+  header.writeUInt16LE(pngs.length, 4);
+  let offset = header.length;
+  pngs.forEach(({ size, data }, i) => {
+    const e = 6 + i * 16;
+    header.writeUInt8(size >= 256 ? 0 : size, e);
+    header.writeUInt8(size >= 256 ? 0 : size, e + 1);
+    header.writeUInt16LE(1, e + 4);
+    header.writeUInt16LE(32, e + 6);
+    header.writeUInt32LE(data.length, e + 8);
+    header.writeUInt32LE(offset, e + 12);
+    offset += data.length;
+  });
+  return Buffer.concat([header, ...pngs.map((p) => p.data)]);
+}
 
 const browser = await chromium.launch();
 const page = await browser.newPage();
-for (const [name, size, pad] of [['icon-192.png', 192, 0.08], ['icon-512.png', 512, 0.08], ['icon-maskable-512.png', 512, 0.22], ['apple-touch-icon.png', 180, 0.08]]) {
-  await page.setViewportSize({ width: size, height: size });
-  await page.setContent(`<style>html,body{margin:0}svg{display:block;width:${size}px;height:${size}px}</style>${svg(pad)}`);
-  await page.screenshot({ path: out(name), omitBackground: false });
-}
+for (const t of TARGETS) writeFileSync(path(t.file), await render(page, t));
+const pngs = [];
+for (const size of ICO_SIZES) pngs.push({ size, data: await render(page, { size, svg: small, scale: 1, bg: null }) });
+writeFileSync(path('app/favicon.ico'), ico(pngs));
+writeFileSync(path('app/icon.svg'), big);
 await browser.close();
+console.log(`Wrote ${TARGETS.length} PNGs, app/favicon.ico (${ICO_SIZES.join(', ')}) and app/icon.svg`);
